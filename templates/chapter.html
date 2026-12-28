@@ -12,9 +12,7 @@
   <meta property="og:type" content="article" />
   <meta property="og:title" content="$if(page-title)$$page-title$ | $endif$$title$" />
   <meta property="og:description" content="Lincoln-Douglas Debate from First Principles by Ethan Nathaniel Elasky." />
-  <meta property="og:image" content="https://lddebatebook.com/images/cover.png" />
-  <meta property="og:image:width" content="1024" />
-  <meta property="og:image:height" content="1536" />
+  <meta property="og:image" content="https://lddebatebook.com/images/ld-book-share-link.png" />
 
 $for(author-meta)$
   <meta name="author" content="$author-meta$" />
@@ -25,10 +23,6 @@ $endif$
 $if(keywords)$
   <meta name="keywords" content="$for(keywords)$$keywords$$sep$, $endfor$" />
 $endif$
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
 
   <style>
     $style.css()$
@@ -54,32 +48,21 @@ $endfor$
   <script src="/header-anchors.js" defer></script>
 </head>
 <body>
-  <header class="site-topbar">
-    <div class="site-topbar-inner">
-      <a class="site-brand" href="/">Lincoln-Douglas Debate from First Principles</a>
-      <div class="topbar-links">
-        <a href="/">Home</a>
-        <a href="/book.pdf">PDF</a>
-        <a href="/book.epub">EPUB</a>
-        <a href="https://github.com/ethanelasky/ld-debate-book" target="_blank" rel="noopener">GitHub</a>
-      </div>
-    </div>
+  <header class="chapter-top-bar">
+    <p class="chapter-book-title"><a href="/">$title$</a></p>
+    <navigation-dropdown expanded="false"></navigation-dropdown>
   </header>
 
-  <main class="page-container">
-    <navigation-dropdown expanded="false"></navigation-dropdown>
-
-    <header class="chapter-header">
+  <main>
 $if(part)$
-      <p class="chapter-part-label">$part$</p>
+    <p class="chapter-part-label">$part$</p>
 $endif$
-      <h1 class="chapter-title">$if(page-title)$$page-title$$else$$title$$endif$</h1>
-    </header>
+    <h1 class="chapter-title">$if(page-title)$$page-title$$else$$title$$endif$</h1>
 
 $if(toc)$
 $if(table-of-contents)$
     <aside class="chapter-toc" aria-label="Chapter contents">
-      <p class="chapter-toc-title">In This Chapter</p>
+      <p class="chapter-toc-title">Chapter Contents</p>
       <nav id="$idprefix$TOC" role="doc-toc">
         $table-of-contents$
       </nav>
@@ -91,44 +74,31 @@ $endif$
       $body$
     </article>
 
-    <nav class="chapter-pager" aria-label="Chapter navigation">
+    <nav id="chapter-navigation" aria-label="Chapter navigation">
 $if(prev-url)$
-      <a href="$prev-url$" class="pager-link pager-link--prev">
-        <span class="pager-label">← Previous</span>
-        <span class="pager-title">$prev-chapter$</span>
-      </a>
+      <a href="$prev-url$" class="prev-chapter">&larr; Previous: $prev-chapter$</a>
 $else$
-      <div></div>
+      <span></span>
 $endif$
 
 $if(next-url)$
-      <a href="$next-url$" class="pager-link pager-link--next">
-        <span class="pager-label">Next →</span>
-        <span class="pager-title">$next-chapter$</span>
-      </a>
-$else$
-      <div></div>
+      <a href="$next-url$" class="next-chapter">Next: $next-chapter$ &rarr;</a>
 $endif$
     </nav>
   </main>
 
-  <footer class="site-footer">
-    <div class="citation-block">
-      <div class="citation-header">
-        <span>BibTeX Citation</span>
-        <button class="copy-cite-btn" type="button">Copy</button>
-      </div>
-      <pre><code id="bibtex-citation">@book{elasky2025lddebate,
+  <footer>
+    <p class="citation-label">Citation</p>
+    <pre><code>@book{elasky2025lddebate,
   author    = {Ethan Nathaniel Elasky},
   title     = {Lincoln-Douglas Debate from First Principles},
   year      = {2025},
   publisher = {Online},
   url       = {https://lddebatebook.com}
 }</code></pre>
-    </div>
-    <div class="footer-meta">
+    <div class="footer-bottom">
       <span>&copy; 2025–2026 Ethan Nathaniel Elasky &middot; <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a></span>
-      <span><a href="https://github.com/ethanelasky/ld-debate-book" target="_blank" rel="noopener">Edit on GitHub</a></span>
+      <span><a href="https://github.com/ethanelasky/ld-debate-book" target="_blank" rel="noopener">GitHub</a></span>
     </div>
   </footer>
 </body>

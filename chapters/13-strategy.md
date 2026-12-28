@@ -1,90 +1,68 @@
 ---
-page-title: "Chapter 13: Topic & Round Strategy"
+page-title: "Chapter 13: Strategy"
 part: "Part IV: Strategy & Mastery"
 prev-url: "/c/12-games-of-debate.html"
 prev-chapter: "12. The Three Games of Debate"
 next-url: "/c/14-mastery.html"
-next-chapter: "14. Mastery: Goals, Intuition & Practice"
+next-chapter: "14. Conclusion, Goals & Intuition"
 ---
 
-# Topic & Round Strategy
+# Strategy
 
-With the high-level framework of the three games established, we can now turn to concrete strategy: how to prepare the negative side of a topic, how to design and defend an affirmative, how to counter specific negative strategies, and how to adapt pre-round.
+Now that we've covered the abstract philosophy of games and improvement in [Chapter 12](/c/12-games-of-debate.html), let's get into concrete strategy on both sides of the topic.
 
-There is an inherent chicken-and-egg relationship between negative and affirmative preparation: negative prep responds to likely affirmatives, while the sharpest affirmatives are engineered specifically to outmaneuver negative generics. Starting with the negative side—which must cover the entire resolution—makes the full board easiest to see.
+## Negative topic strategy
 
-## Negative Topic Strategy
+We'll start with the philosophy of topic prep. There's a bit of a chicken-egg problem here. If I talk about aff research first and then explain how neg research is reactive to possible AFFs, I'll be neglecting the fact that the best AFFs are reactive to negs, maximizing aff ground in comparison to neg ground. If I talk about how AFFs are reactive first, then I'll be begging the question of reacting to what. So we'll discuss negs first and just assume the neg has to prep the whole topic, not just the most common affs (which is correct).
 
-Your baseline benchmark before any tournament is straightforward: **have at least one well-prepared 2NR (ideally more than one) ready against every major affirmative on the topic.** Build your negative files in three layers:
+Let's assume you want to cover the affs you'll be debating. To win against every aff, you'll need to have at least one 2NR against every aff, whether that be a generic, topicality, or a specific case argument. Just make sure that you have a 2NR (preferably more than one) against every aff before your first tournament.
 
-### 1. Topic Generics (Highest Priority)
+The first thing I'll talk about are generics. These are hard to find but are well worth your time. Generics are arguments that answer every aff in a category (i.e. in the category of being topical), which means they save you the effort of cutting entirely specific case negs against each aff. There's no question that generics are often the best arguments on a topic. On the 2019 Lincoln-Douglas JanFeb military aid topic, the demining PIC beat literally every aff. On the 2017–2018 college policy healthcare topic, the States counterplan was literally topic-warping. On basically every topic since the beginning of time, there have been politics disads run in conjunction with whatever the Agent CP du jour was. On all international topics, there are critiques of realism that apply to basically every policy aff. The point I am making is that almost all topics have generics that will just destroy any aff not built to beat them.
 
-**Generics** are negative positions that apply to every topical affirmative—or an entire major category of affirmatives—saving you from writing completely bespoke case negatives for every opponent. Generics are consistently the highest-value prep on any topic:
+Try to brainstorm aff responses and brainstorm potential 2NR responses that you can put in your file. It also helps to have specific evidence for each aff that you read with your generic, depending on how good your general link evidence is. For instance, it helped DebateDrills a lot when reading the Bioweapons DA on the Lincoln-Douglas 2020 nuclear weapons topic to have evidence that X country specifically had motivation to acquire substitute weapons in addition to our general link evidence.
 
-- On the Jan–Feb 2019 LD military aid topic, the **demining PIC** applied to virtually every affirmative.
-- On the 2017–18 college policy healthcare topic, the **50 States counterplan** warped the entire resolution.
-- Across almost every domestic policy topic, **politics disadvantages** paired with an **agent counterplan** form a reliable baseline.
-- Across almost every international relations topic, **critiques of realism** link to nearly every policy affirmative.
+The next thing I'll talk about is topicality. Topicality on many topics can be a generic. If you have two topicality violations, one saying the aff must include X and one saying the aff must not include X, then you have a winner.
 
-Do not stop at cutting the 1NC shell. Anticipate standard 1AR responses, write targeted 2NR blocks in advance, and supplement your generic with short **aff-specific link cards** wherever possible. For instance, when DebateDrills ran the Bioweapons DA on the 2020 nuclear weapons topic, pairing our generic links with country-specific proliferation evidence made the disadvantage dramatically harder to answer.
+The last thing I'll talk about with regards to the topic is specific case negative positions. This should be the last thing you work on, as it will apply on top of your generics that you hopefully cut links to every aff for. As the topic goes on and as you get better, you'll be expected to have better evidence that is more specific to the aff. Otherwise, the aff will be able to point this out, and at some point your craftiness will have diminishing marginal returns.
 
-### 2. Topicality as a Generic
+There comes a time while being neg when none of your prep seems to apply. Assuming you did your prep well, the aff is most likely non-topical and you should go for T. Some other strategies versus non-topical affs are found in [Chapter 6](/c/06-affirmative.html#non-resolutional-kritikal-affirmatives). Again, I'd like to reiterate that T is far and away the best position and is where you should spend most of your time preparing for non-topical affs. Truth and justice.
 
-On many resolutions, well-crafted topicality shells function as generics in their own right. If you hold two complementary interpretations—one proving the affirmative *must* include $X$ and another proving it *must not* include $X$—you cover huge swaths of questionable affirmatives efficiently.
+Scotty makes the points I made above [here](https://hsimpact.wordpress.com/2016/02/24/so-you-want-to-win-the-toc-part-1/), so if you want to read the same thing in a bit more detail feel free.
 
-Whenever you hit an affirmative that none of your prepared topic generics touch, assume (assuming you prepped the topic thoroughly) that the affirmative is **non-topical** and prepare to go for T-Framework. While other responses against non-topical affirmatives exist (see [Chapter 6](/c/06-affirmative.html#non-resolutional-kritikal-affirmatives)), T-Framework remains far and away your highest-percentage 2NR and deserves the lion's share of your prep against non-resolutional cases.
+## Affirmative topic strategy
 
-### 3. Specific Case Negatives
+So now let's talk about AFF research. This research is a lot harder than neg research because you have to isolate several affirmatives, figure out what the neg responses/generics to each are, and then pick the one that has the best answers. I haven't found a shortcut for this, BUT writing a "good enough" aff for the first tournament or two and then re-evaluating (especially over winter break / after the regular season ends on the TOC topic) will often do.
 
-Cut hyper-specific case negatives **last**, layering them on top of your generics. As a season progresses and you face stronger opponents, judges expect increasingly specific evidence tailored to the exact 1AC in front of you; generic cleverness runs into diminishing returns without case-specific clash.
+People often write 1ACs with the goal of avoiding clash, but this is bad practice for everyone except those who are past the bid level. It's a clear example of how maximizing in-round strategy as a younger debater sometimes trades off with focus on the improvement game.
 
-Scott Phillips covers this exact negative preparation hierarchy in [So You Want to Win the TOC (Part 1)](https://hsimpact.wordpress.com/2016/02/24/so-you-want-to-win-the-toc-part-1/).
+People's first instinct whenever they play a game like debate is to figure out how to win. They'll find strategies that work for them and then stick to those strategies, investing more time because they assume that what worked for them at lower levels will continue to work well. But, as we saw with the process counterplan example, there are usually diminishing marginal returns to getting good at process counterplans. Getting good at process counterplans develops a specific skillset (i.e. avoiding clash, getting good at "risk of a link" framing) which often isn't applicable to other styles of debate. My point here is that the strategy for maximizing wins early on (reading a process counterplan or a clash-avoiding 1AC) doesn't readily translate over to maximizing wins as a debater in out-rounds (beating your opponents with intense amounts of argument resolution). To close this thought, stick with big 1AC arguments unless you're consistently bidding. Big 1ACs are where most of the literature is, ensuring that you have not only enough evidence for your 1AC but also for easily available viable 1AR addons and 1AR blocks.
 
-## Affirmative Topic Strategy
+## Answering specific neg strategies
 
-Designing a great affirmative is actually harder than prepping the negative: you must survey multiple candidate cases, map every major negative generic against each one, and pick the affirmative with the cleanest, strongest 1AR answers. There is no shortcut—though writing a solid, "good enough" affirmative for your first tournament or two and revising it mid-season (especially over winter break or ahead of the TOC topic) is a very practical workflow.
+So now let's talk specifically about answering specific neg strategies. The things I'll talk about are all preparable pre-tournament, which means you shouldn't have any excuse to lose to good neg strategy.
 
-### Resist Clash-Avoidant Affirmatives Early On
+### 1. When the neg reads a counterplan that solves the aff and has a net benefit
 
-Debaters naturally try to write 1ACs that dodge negative clash altogether. Unless you are already consistently winning bids, **resist this urge**. It is a textbook clash between the tournament game and the improvement game:
+The aff has a few ways to address this situation. First, they can prevent it from happening by reading advantages that aren't solved by the same counterplan. Second, the aff can go for a solvency deficit. You can do this in two ways. You could read evidence in the 1AC that only your method solves—e.g. "ONLY Congressional action solves" is a good preempt to agent counterplans. You could also start the solvency deficit debate in the 1AR, either by sticking to your advantage or by reading an addon.
 
-- Narrow, clash-avoiding affs and gimmicky process counterplans train a narrow toolkit (dodging links, *"risk of a link"* framing) with a hard ceiling.
-- High-level elimination rounds are decided by **dense argument resolution and evidence comparison**.
-- **Big-stick, mainstream 1ACs** sit in the deepest part of the topic literature—giving you far stronger 1AC cards, better 1AR blocks, and credible 1AR addons.
+Addons are new pieces of aff offense. Affs in policy debate will often read them against counterplans that solve the rest of their aff. For example, if the neg reads an executive counterplan versus a Congress aff, the aff's addon could say that Congressional action is independently key to solving X impact. They're not read as much in LD because people are scared of devoting part of the 1AR to new offense, considering that they're already at a time disadvantage. And it's unclear whether the neg gets 2NR counterplans to answer AFF addons. However, they are a good way to answer tricky negs.
 
-## Countering Specific Negative Strategies
+The third option is to turn the net benefit. Aff choices are usually the link turn and the impact turn. There's usually evidence for both, and you should be prepared to do both.
 
-Every major negative strategy below can be prepared before the tournament—there is no reason to be caught off guard in-round.
+The last thing I'll say is to prepare to deviate from your plans if the neg is too hard to beat. If the neg reads multiple plan-inclusive conditional counterplans that link to each other's net benefits, as well as a topicality argument and good case answers, you're going to be in a tough spot. You can't link or impact turn just one net benefit because the neg can always just go for the other counterplan. Extending your aff and reading addons will be difficult because the neg can just kick the counterplan that doesn't solve the addon and go for one that does. Winning the debate on defense will be tough with a risk of a net benefit. The real solution here requires some combination of introducing new offense, because you will lose this debate if you stick to your aff unless your answers are just incredible. Prepare to invest in conditionality bad (and PICs bad if your judge is good for it). You should also consider turning every net benefit or not going for your aff and reading addons that one or more of their counterplans don't solve. And don't forget to put some defense on each net benefit. That way your 2AR can either be a compelling theory argument or some offense that isn't easily solved by a counterplan, which puts a lot of pressure on the 2NR.
 
-### 1. Against a Counterplan That Solves the Aff + Net Benefit
+I know it might seem naïve for me to suggest all of these strategic options while knowing that you probably don't have this much prep. For people not yet 4–2 / bid round, I suggest not worrying too much about the above advice. You might want to focus on your fundamentals more before you start wading into this. If you are 4–2 and frustrated, though, it is wise to start thinking about this and preparing this way.
 
-You have four primary tools:
+### 2. When the neg reads a K
 
-1. **Structural prevention in the 1AC:** Pair advantages that cannot both be solved by the same counterplan.
-2. **Solvency deficits and addons:** Either read 1AC preempts explaining why *only* your mechanism solves (*"ONLY Congressional action solves"*), or introduce a 1AR **addon**—a new, concise piece of affirmative offense that the counterplan fails to solve (e.g., arguing Congressional passage independently solves an additional impact against an Executive CP). LD debaters underuse addons out of fear of 1AR time pressure (and ambiguity over whether 2NRs get new counterplans against addons), yet they are potent weapons against tricky counterplan strategies.
-3. **Turn the net benefit:** Have both link-turn and impact-turn blocks ready for every major topic disadvantage.
-4. **Pivot when facing multi-CP / multi-PIC 1NCs:** Against a brutal 1NC combining multiple conditional PICs (each linking to the other's net benefit), topicality, and strong case hits, simply extending your original 1AC rarely works—turning one net benefit lets the negative kick to the other counterplan, and pure defense loses to any risk of a net benefit. You must inject **new offensive pressure**: invest heavily in *conditionality bad* (and *PICs bad* in front of receptive judges), turn multiple net benefits, or read addons that at least one counterplan cannot solve—always paired with solid defense on every net benefit so your 2AR has a decisive, clean path.
+As discussed in [Chapter 9](/c/09-kritik.html), there are basically two main strategies versus the K. You can either win your aff is good under your framing, or you can win it is good under theirs.
 
-*(If you are not yet consistently going 4–2 or reaching bid rounds, focus on nailing fundamentals before worrying about multi-PIC pivot strategies. Once you hit that 4–2 plateau, this level of prep is what breaks you through.)*
+Either way though you need to minimize the connection between what they think is wrong with the world and your aff. In other words, you should follow the "offensive defenses" strategy—paired no-link and link-turn blocks. In case you need to see the articles Scotty wrote again, see [here](https://hsimpact.wordpress.com/2019/09/25/prepping-to-defend-your-aff/) and [here](https://hsimpact.wordpress.com/2019/09/26/prepping-to-defend-your-aff-2-mechanics/).
 
-### 2. Against a Kritik
+For more reading on topic prep from Scotty: writing a new aff [here](https://hsimpact.wordpress.com/2017/03/11/toc-prep-4-meta-game-strategy-and-the-dying-of-the-light/), why new AFFs aren't always the best [here](https://hsimpact.wordpress.com/2016/02/25/so-you-want-to-win-the-toc-part-2/), how to do neg prep [here](https://hsimpact.wordpress.com/2021/02/26/the-clock-is-ticking/), and how to survey the wiki and find prep updates [here](https://hsimpact.wordpress.com/2017/03/08/toc-prep-2-updates/).
 
-As introduced in [Chapter 9](/c/09-kritik.html), there are two overarching ways to beat a kritik: win that your affirmative is desirable under **your framework** (plan consequences), or win that it is desirable under **theirs**.
+## Pre-round strategy
 
-In either path, minimize the link between your affirmative and whatever structural harm the kritik isolates by prepping **"offensive defenses"**—paired no-link and link-turn blocks tailored to your 1AC. Review Scott Phillips's two-part guide on building these blocks: [Prepping to Defend Your Aff](https://hsimpact.wordpress.com/2019/09/25/prepping-to-defend-your-aff/) and [Part 2: Mechanics](https://hsimpact.wordpress.com/2019/09/26/prepping-to-defend-your-aff-2-mechanics/).
+So we've discussed research on both sides to some degree. Now I want to talk about pre-round strategy. The first things you should be thinking about are your opponent and your judge. If you're playing the improvement game primarily, try to debate your opponent at their strongest. If you're playing the tournament game, try to take advantage of their weakness. No matter which game you're playing, you should adapt to your judge. If you're playing the tournament game, they'll have the best understanding of arguments they're familiar with, minimizing the chance of an erroneous loss. If you're playing the improvement game, they'll be able to give you the best feedback on things.
 
-### Further Reading on Topic Preparation
-
-- [TOC Prep 4: Meta-Game Strategy and the Dying of the Light](https://hsimpact.wordpress.com/2017/03/11/toc-prep-4-meta-game-strategy-and-the-dying-of-the-light/) — deciding when and how to write a new affirmative.
-- [So You Want to Win the TOC (Part 2)](https://hsimpact.wordpress.com/2016/02/25/so-you-want-to-win-the-toc-part-2/) — why breaking a brand-new aff isn't always optimal.
-- [The Clock Is Ticking](https://hsimpact.wordpress.com/2021/02/26/the-clock-is-ticking/) — disciplined negative preparation.
-- [TOC Prep 2: Updates](https://hsimpact.wordpress.com/2017/03/08/toc-prep-2-updates/) — surveying the wiki and maintaining file updates.
-
-## Pre-Round Strategy and Judge Adaptation
-
-Before every round, evaluate two variables: **your opponent** and **your judge**.
-
-- **Opponent:** If you are playing the *improvement game*, engage your opponent on their strongest ground so you get the highest-quality test. If you are playing the *tournament game*, target their weakest prepared area.
-- **Judge:** Regardless of which game you are prioritizing, **always adapt to your judge.** In the tournament game, running arguments your judge understands deeply minimizes the risk of random misinterpretation; in the improvement game, judges give their sharpest, most actionable feedback on styles they know best.
-
-Never read a dense, esoteric kritik in front of a strict policy hack, and never force a hyper-technical counterplan competition debate in front of a dedicated kritik judge. Meet the judge where they are, and let your preparation do the work.
+That means it's smart to not read a complicated K in front of policy hacks and equally not smart to have a dense counterplan competition debate in front of a K judge.

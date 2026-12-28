@@ -14,18 +14,18 @@ class NavigationDropdown extends HTMLElement {
         ]
       },
       {
-        title: 'Part I: Form & Delivery',
+        title: 'Part I: Form',
         items: [
-          { href: '/c/02-delivery.html', label: '2. Charisma & Vocal Delivery' },
-          { href: '/c/03-organization.html', label: '3. Organization & Flowing' }
+          { href: '/c/02-delivery.html', label: '2. Charisma & Sound' },
+          { href: '/c/03-organization.html', label: '3. Organization' }
         ]
       },
       {
         title: 'Part II: Argumentation',
         items: [
-          { href: '/c/04-arguments.html', label: '4. Micro-Arguments' },
+          { href: '/c/04-arguments.html', label: '4. Arguments' },
           { href: '/c/05-disadvantage.html', label: '5. The Disadvantage' },
-          { href: '/c/06-affirmative.html', label: '6. The Affirmative' },
+          { href: '/c/06-affirmative.html', label: '6. Affirming' },
           { href: '/c/07-counterplan.html', label: '7. The Counterplan' },
           { href: '/c/08-topicality-and-theory.html', label: '8. Topicality & Theory' },
           { href: '/c/09-kritik.html', label: '9. The Kritik' }
@@ -34,16 +34,16 @@ class NavigationDropdown extends HTMLElement {
       {
         title: 'Part III: Research & Resolution',
         items: [
-          { href: '/c/10-research.html', label: '10. Research & Evidence Ethics' },
-          { href: '/c/11-argument-resolution.html', label: '11. Argument Resolution & Clash' }
+          { href: '/c/10-research.html', label: '10. Research' },
+          { href: '/c/11-argument-resolution.html', label: '11. Argument Resolution' }
         ]
       },
       {
         title: 'Part IV: Strategy & Mastery',
         items: [
           { href: '/c/12-games-of-debate.html', label: '12. The Three Games of Debate' },
-          { href: '/c/13-strategy.html', label: '13. Topic & Round Strategy' },
-          { href: '/c/14-mastery.html', label: '14. Mastery: Goals & Intuition' }
+          { href: '/c/13-strategy.html', label: '13. Strategy' },
+          { href: '/c/14-mastery.html', label: '14. Conclusion, Goals & Intuition' }
         ]
       },
       {
@@ -69,9 +69,9 @@ class NavigationDropdown extends HTMLElement {
     }).join('');
 
     this.innerHTML = `
-      <div class="nav-dropdown-wrap">
+      <div>
         <button class="dropdown-button" type="button" aria-expanded="${initialExpanded}">
-          <span>Table of Contents</span>
+          <span><strong>Navigation</strong></span>
           <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
@@ -81,9 +81,9 @@ class NavigationDropdown extends HTMLElement {
             ${sectionsHtml}
           </nav>
           <div class="nav-footer-bar">
-            <a href="/">Book Home</a>
-            <a href="/book.pdf">Download PDF</a>
-            <a href="/book.epub">Download EPUB</a>
+            <a href="/">Home</a>
+            <a href="/book.pdf">PDF</a>
+            <a href="/book.epub">EPUB</a>
             <a href="https://github.com/ethanelasky/ld-debate-book" target="_blank" rel="noopener">GitHub</a>
           </div>
         </div>
@@ -129,19 +129,3 @@ class NavigationDropdown extends HTMLElement {
 if (!customElements.get('navigation-dropdown')) {
   customElements.define('navigation-dropdown', NavigationDropdown);
 }
-
-document.addEventListener('DOMContentLoaded', () => {
-  const copyBtn = document.querySelector('.copy-cite-btn');
-  const citeCode = document.querySelector('#bibtex-citation');
-  if (copyBtn && citeCode) {
-    copyBtn.addEventListener('click', () => {
-      navigator.clipboard.writeText(citeCode.textContent.trim()).then(() => {
-        const original = copyBtn.textContent;
-        copyBtn.textContent = 'Copied';
-        setTimeout(() => {
-          copyBtn.textContent = original;
-        }, 1800);
-      }).catch(() => {});
-    });
-  }
-});

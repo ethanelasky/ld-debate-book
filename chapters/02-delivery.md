@@ -1,88 +1,79 @@
 ---
-page-title: "Chapter 2: Charisma & Vocal Delivery"
-part: "Part I: Form & Delivery"
+page-title: "Chapter 2: Charisma & Sound"
+part: "Part I: Form"
 prev-url: "/c/01-ground-rules.html"
-prev-chapter: "1. The Ground Rules of Lincoln-Douglas"
+prev-chapter: "1. The Ground Rules"
 next-url: "/c/03-organization.html"
-next-chapter: "3. Organization & Flowing"
+next-chapter: "3. Organization"
 ---
 
 ```{=latex}
 \clearpage
-\part*{Part I: Form \& Delivery}
-\addcontentsline{toc}{part}{Part I: Form \& Delivery}
+\part*{Part I: Form}
+\addcontentsline{toc}{part}{Part I: Form}
 ```
 
-# Charisma & Vocal Delivery
+# Charisma & Sound
 
-## Why Form Matters
+## What is form, and why does it matter?
 
-Form encompasses everything in a debate round that is not the literal words on the page: physical appearance, posture, body language, facial expressions, vocal tone, pacing, and delivery.
+Form includes everything that is not the literal words in the debate—from physical appearance, body language, and facial expressions to tone of voice and delivery.
 
-Form matters because judges are not perfectly logical computers—they are human. As much as some debaters wish it were otherwise, 2NRs rarely win simply by machine-gunning short, undeveloped arguments ("blips") at their opponents. If judges were purely rational calculators, debaters would never have to make impact comparisons; judges would already know how to weigh magnitude, probability, and timeframe, and could cast their ballot the instant the 2AR ended.
-
-That is obviously not the world we live in. Even though many judges describe their paradigm as *tabula rasa* (blank slate), judges still want to feel persuaded by the speaker in front of them. Charisma, vocal delivery, and organization all tap directly into a judge's desire to be persuaded. We will cover charisma and sound in this chapter, and organization in the next.
+Form is important. Judges aren't perfectly logical computers. Obviously, they're human. As much as some people would like it to be the case, 2NRs don't often win by machine-gunning blips (short arguments) at their opponents. If judges were actually rational calculators, debaters would never have to make comparisons. Judges wouldn't need help resolving how likely, how big, and how soon your impacts will happen. Judges would already know how to decide and would be able to vote as soon as the 2AR ends. That is obviously not the world we live in. Even though many judges claim a somewhat mechanical paradigm of *tabula rasa* (blank slate), judges definitely want to feel connected with who they are evaluating. Charisma, sound, and organization all tap into a judge's desire to be persuaded. I'll talk about charisma and sound in this chapter, and organization in the next.
 
 ## Charisma
 
-### What Is Perceptual Dominance?
+### What is perceptual dominance?
 
-Debaters often use the phrase "perceptual dominance" to describe strong form in a round. I dislike that term because it sounds needlessly Freudian—instead, I will call this skill **charisma**.
+Debaters often use the words "perceptual dominance" to mean good form in debate. I don't like the words perceptual dominance because I think they sound Freudian. Instead, I'll call this skill charisma.
 
-Imagine a few speakers who embody charisma. Speakers who come to mind for me include Barack Obama, Steve Jobs, and Dwarkesh Patel. Ask yourself what *makes* them charismatic. Is it their posture? Their cadence? Their body language?
+I want you to imagine some speakers who embody charisma. Some that come to me include Barack Obama, Steve Jobs, and Dwarkesh Patel. Try to imagine what *makes* them charismatic. Is it their posture? Is it their speech patterns? Is it their body language?
 
-Charismatic speakers share several core qualities. Their speech and movement are controlled. They do not stumble or rush anxiously. They stay calm under pressure. Their words carry weight, and their pauses are just as intentional as their sentences. Above all, they project comfortable confidence.
+The answer is that charismatic people all share a few qualities. Their speech and movement are controlled. They don't stumble or stutter. They are calm. Their words take up weight. Their pauses are just as intentional as their words. It's comfortable confidence that they embody.
 
-Because these qualities are inherent to human communication, they matter enormously in debate. Charismatic debaters are comfortable with what they are doing, and the judge immediately senses it. They are unafraid to defend their positions and exploit holes in their opponent's arguments. Put simply, charisma means having a real human presence in the round—not sounding like a nervous wreck or a robot.
+Since these qualities are inherent to speech, they obviously factor into debate. Charismatic debaters are comfortable with what they do, and the judge can see that too. They're not afraid to defend their position and take advantage of the holes in others' positions. You can also call this trait having a personality, or alternatively, not being a nervous wreck or a robot.
 
-You can see charisma in action by watching Will Morgan, formerly of the University of Michigan college policy team. Even when he is saying complete nonsense in [this 1AC cross-examination](https://youtu.be/npEtCApMh0k), Morgan clearly exudes charisma. Despite Michigan State's Tyler Thur asking sharp, intuitive questions, it is hard not to like Morgan in the exchange.
+You can see charisma in action by watching Will Morgan, formerly of the Michigan college policy team. Even though he's spewing nonsense in [this 1AC cross-examination](https://youtu.be/npEtCApMh0k), Will Morgan clearly exudes a lot of charisma. Despite Michigan State's Tyler Thur asking intuitive questions, it's hard to not like Morgan here.
 
-### How Charisma Enters Judge RFDs
+### How exactly does charisma make it into RFDs?
 
-You might wonder how charisma actually translates into a judge's Reason for Decision (RFD). Many newer debaters assume that flow judges operate completely differently from traditional ("lay") judges—that lay judges vote on pathos while flow judges vote purely on logic.[^ch2-1]
+You might be wondering how charisma figures into a judge's reason for decision (RFD). Many newer debaters assume that flow judges are completely unlike traditional judges. This common yet naïve assumption is that traditional judges vote on pathos, and flow judges vote on logic.[^ch2-1]
 
-In reality, charisma acts as a filter for how your arguments are interpreted. When a judge gets the impression that you are in command of the round, they naturally frame the debate from your side of the flow. They begin with the presumption that you are winning and look for the logical pieces that justify that conclusion. Unlike the Econ 101 model of perfectly rational agents moving strictly from evidence to conclusion, real people often move from conclusion to evidence. Better to give the judge the conclusion first and supply the arguments that reinforce it.[^ch2-2]
+The reality is that charisma is a filter for performance. If a judge thinks that you're winning, they will likely frame the debate in their head from your side. This judge will start with the presumption that you won, trying to use logic and argumentation to justify this decision. Unlike our Econ 101 model of rational people, who go from evidence to conclusion, most people in the real world go from conclusion to evidence. "Rational people" is an oxymoron. Better to give the judge the conclusion to start with and let them find pieces that support it.[^ch2-2]
 
-### How to Build Charisma
+Charisma is difficult to improve at, as it's a skill that everyone has been practicing their whole lives. Here are some suggestions:
 
-Charisma is difficult to improve because it draws on interpersonal habits you have practiced your whole life. Here are concrete ways to develop it:
+- Read a book on an activity where charisma is more centrally important, like improv comedy: I recommend the first chapter of *Impro*, by Keith Johnstone. Other people have recommended Dale Carnegie's *How to Win Friends and Influence People*, but this book's diction made me put it down.[^ch2-3]
+- Give the same speech but with different demeanors. Consider playing a military commander, a wallflower, a friendly nerd, a jock, etc. Or perhaps try doing this in life (note: doing it with the same people doesn't work, unless it's part of something like improv comedy). Part of finding your "voice" is realizing that the one you use for daily life is not the only one you are capable of. Wearing different personas can help you gain perspective on what your current persona may be lacking and can provide you easy material to incorporate.
+- Start examining how people's personalities influence how they interact with others. You can find good examples in books, movies, and TV (also, it's good to understand how their actions/reactions demonstrate their personalities/feelings). The important thing here is that you start thinking about and recognizing socially desirable and undesirable behavior within others, so you can start to understand it within yourself.
+- Get a customer-facing job that allows you to experiment with your demeanor. People will react totally differently to you if your voice is cracking, your shoulders are shrugged, or your head is down compared to if your voice is smooth, your shoulders are relaxed, and your head is up (while making good eye contact). Or, you can talk to service workers and new people at parties. The key is lots and lots of trial and error.
+- Get friends you can joke around with—be able to make fun of your friends in non-hurtful ways (as well as being able to take a joke yourself). Being able to make/take a joke well is a sure sign of confidence since it shows others that you're funny and not anxious/defensive. Being humorous is also the key to acknowledging many weird situations, creating camaraderie between you and the judge, showing them that you're not a robot, and showing them that you're able to think on your feet. And it's a great way to boost your speaks in-round.
+- Do lots of debates—you'll get better at being confident the more you practice debating, so just by doing it a lot you'll get pretty decent at it.
+- Go to therapy—a lot of people have ingrained developmental trauma that causes them to shut down or get defensive whenever they experience conflict. Debate is inherently about conflict, so you should get the help you need if you see your persona in a debate round as inferior to your persona in real life. A book I can recommend here is *Already Free* by Bruce Tift—it's not a substitute for therapy, but it can help you understand why you have certain behavioral patterns and can get you thinking about how to acknowledge/work on those parts of yourself.
+- Drills—the most important drills on this topic focus on style and delivery, not so much content. You should be able to say nonsense while maintaining the same level of charisma. CX is doubly relevant since it's the only time in a debate where you'll be having normal conversations with your opponents.
 
-- **Study disciplines where charisma is central.** Read a book on improv comedy—I recommend the first chapter of *Impro* by Keith Johnstone. Others recommend Dale Carnegie's *How to Win Friends and Influence People*, though its style made me put it down.[^ch2-3]
-- **Experiment with personas.** Deliver the same speech using completely different demeanors: a military commander, a wallflower, a friendly nerd, an athlete. Part of finding your speaking voice is realizing that your default everyday persona is not the only one available to you. Trying on different personas exposes what your current delivery lacks and gives you new tools to draw from.
-- **Observe social dynamics deliberately.** Pay attention to how people's personalities shape interactions in everyday life, books, film, and television. Start noticing what makes certain behaviors feel socially grounded and others feel awkward or defensive so you can recognize those patterns in yourself.
-- **Practice high-volume human interaction.** Take a customer-facing job, or consciously test your demeanor when talking with service workers and new people at social gatherings. People react noticeably differently depending on whether your voice is steady, your shoulders are relaxed, and your eye contact is natural. Improvement here comes from trial and error.
-- **Cultivate humor and lightness.** Spend time with friends where you can trade light-hearted banter—both giving and taking a joke comfortably. Handling humor well signals confidence rather than defensiveness. In-round, appropriate humor acknowledges awkward moments, builds camaraderie with the judge, shows you can think on your feet, and boosts speaker points.
-- **Debate frequently.** Confidence grows naturally with repetition; the more rounds you accumulate, the calmer you will feel.
-- **Address deeper conflict anxiety if needed.** Some debaters freeze or become overly defensive whenever conflict arises. Because debate is inherently adversarial, if you notice that your in-round persona consistently shrinks compared to your everyday self, consider working with a therapist or counselor. Bruce Tift's *Already Free* is not a substitute for therapy, but it is a helpful book for recognizing and working through ingrained behavioral patterns.
-- **Run delivery-focused drills.** Practice speaking with polish and authority even when delivering nonsense content. Cross-examination is especially important to drill, since it is the one part of a round where you hold a direct conversation with your opponent.
+## Sound {#vocal-delivery-and-sound}
 
-## Vocal Delivery and Sound
+*How does the way you sound factor into the way people perceive you?*
 
-### Avoiding Cargo-Cult Spreading
+When you first saw national circuit-level debate, you probably thought that their style of speaking was incomprehensible. Then, you got used to listening to people speed read (spread), but you probably thought it still didn't sound great. After a while, you probably got used to it. Double-breathing and yelling became normal to you. While it's good that you've become accustomed to spreading, we should be able to agree that neither double-breathing nor yelling sound great. The only reason why people continue to do them is because they see skilled debaters online do them and they [mimic them](https://calteches.library.caltech.edu/51/2/CargoCult.htm). Don't do this.
 
-When you first watch national-circuit debate, speed reading ("spreading") sounds incomprehensible. Eventually your ear adapts, and habits like double-breathing and shouting start to feel normal. Even once you are used to spreading, however, neither double-breathing nor shouting sounds good. Debaters keep doing them primarily because they imitate successful debaters they see online—a textbook case of [cargo-cult mimicry](https://calteches.library.caltech.edu/51/2/CargoCult.htm). Do not copy bad habits just because good debaters succeed despite them.
+Not only do these practices sound bad, but they will also affect your debating.
 
-These habits hurt your performance in two concrete ways:
+If you scream/yell/shout your words, your voice will become prematurely hoarse. Destroying your voice in the preliminary rounds is not a good recipe for elimination round success. Screams also strain the ear, which makes it harder for your judge to understand you.
 
-- **Shouting destroys stamina and clarity.** Screaming your words makes your voice hoarse early in a tournament. Wrecking your voice in preliminary rounds is a terrible way to prepare for elimination rounds, and harsh volume fatigues the judge's ear, making you harder to follow.
-- **Double-breathing disrupts fluidity.** Gasping twice between phrases is simply a form of stumbling. It breaks sentences awkwardly where a single controlled breath would suffice, reducing clarity. Research also links irregular, shallow breathing to heightened physiological nervousness.[^ch2-4]
+Double-breathing is just a form of stumbling. It creates unnecessary interruptions in your words when a single breath would do. This leads to less fluid and understandable sentences. Research suggests that less controlled breathing also makes you more nervous.[^ch2-4]
 
-### How You Should Sound
+You should sound like a normal person when you're spreading, except your words should come out much more quickly. It may be difficult to start speaking like a normal person on 3x speed after training yourself to sound like a "debater," but you'll get it quickly if you practice it. You can see Scotty explain this [here](https://hsimpact.wordpress.com/2016/03/16/do-you-want-to-be-top-speaker-at-the-toc-part-2-stop-cutting-cards-start-working-on-craft/) under the header "Questions about part 1."
 
-When spreading, you should sound like a normal conversational speaker played back at 3× speed—not like a caricature of a "debater." If you have already trained yourself into artificial debate cadences, unlearning them takes conscious effort, but you will adjust quickly with deliberate drills. Scott Phillips explains this well [here](https://hsimpact.wordpress.com/2016/03/16/do-you-want-to-be-top-speaker-at-the-toc-part-2-stop-cutting-cards-start-working-on-craft/) under the heading "Questions about part 1."
+When you debate, you should be standing if able. When standing, reading material should be somewhere between the eye and the solar plexus and should be around one to two feet away from your body. In all cases, good posture is important. That way you'll be able to breathe deeply with your diaphragm, rather than shallowly through your accessory chest muscles. You'll take fewer total breaths, increasing your fluidity and your word count.
 
-Posture matters just as much as vocal mechanics:
+Some ways to improve your sound include:
 
-- Stand while speaking whenever able.
-- Position your laptop or reading material between eye level and your solar plexus, roughly one to two feet away.
-- Keep your chest open and shoulders relaxed so you breathe deeply from your diaphragm rather than shallowly from your upper chest. Deeper breaths mean fewer total pauses, smoother phrasing, and higher effective word count.
+- Incorporating the above feedback while doing speaking drills.
+- Scotty has a sample drill schedule and miscellaneous feedback on how to sound better [here](https://hsimpact.wordpress.com/2016/03/09/how-to-be-top-speaker-at-the-toc-part-1/).
 
-### Sound Drills
-
-- Incorporate conversational pacing, volume control, and diaphragmatic breathing directly into your daily speaking drills.
-- Follow Scott Phillips's [sample speaking drill schedule](https://hsimpact.wordpress.com/2016/03/09/how-to-be-top-speaker-at-the-toc-part-1/) for structured practice on clarity and speed.
-
-[^ch2-1]: There is a common archetype of debater who loses a round in front of a parent judge to a technically weaker but more charismatic opponent and concludes that judging ought to start and end strictly on the flow ("If only my judges were smarter"). These debaters often gravitate toward circuit debate assuming technical skill is all that matters. That intuition isn't entirely wrong—I felt the same way as a freshman. Flow debate does place far greater weight on logic than lay debate, but dismissing charisma altogether is an overcorrection.
-[^ch2-2]: There is also a ceiling-based explanation for why charismatic debaters rise to the top: once competitors reach elite technical speed and word economy, marginal gains on pure mechanics flatten out, leaving delivery and confidence as the primary differentiators.
-[^ch2-3]: There is a broader lesson here: to improve rapidly at a sub-skill, study or practice an activity where that skill is the main event, learning from specialists who teach it directly. That is why I took speech lessons—rather than debate lessons—to improve my charisma.
-[^ch2-4]: See [Conrad et al. (2007), *Applied Psychophysiology and Biofeedback*](https://link.springer.com/article/10.1007/s10484-007-9034-x), on breathing patterns and anxiety.
+[^ch2-1]: There is a type of debater who loses a round to a technically incompetent yet charismatic opponent while being judged by a parent. These types often believe that judge evaluation should start and end on the flow. "If only my judges were smarter," they claim. These debaters tend to filter themselves out of traditional debate with the belief that their technical skills would be better suited to flow debating. This intuition isn't wrong per se. In fact, this was my mentality when I was a freshman. They are correct that more emphasis is placed on logic in "flow" debate when compared with "lay" debate, but in the process they often erroneously write off charisma entirely.
+[^ch2-2]: There's also a set-based explanation that explains why confident debaters are the best. The logic is that at a certain point, the people who succeeded due to sheer technical skill start to stagnate; that hill has more-or-less been climbed. There's only so much someone can do to get faster/more word efficient, leaving improving confidence as the only way to get better.
+[^ch2-3]: There is a broader life lesson—to rapidly improve at a skill, you can join (or practice for) an activity that directly relies on that skill, in the process finding expert teachers who are more specialized at teaching that skill. There's a reason why I took speech lessons to get better at charisma (and not debate).
+[^ch2-4]: [https://link.springer.com/article/10.1007/s10484-007-9034-x](https://link.springer.com/article/10.1007/s10484-007-9034-x).

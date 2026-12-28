@@ -1,78 +1,75 @@
 ---
-page-title: "Chapter 3: Organization & Flowing"
-part: "Part I: Form & Delivery"
+page-title: "Chapter 3: Organization"
+part: "Part I: Form"
 prev-url: "/c/02-delivery.html"
-prev-chapter: "2. Charisma & Vocal Delivery"
+prev-chapter: "2. Charisma & Sound"
 next-url: "/c/04-arguments.html"
-next-chapter: "4. Micro-Arguments"
+next-chapter: "4. Arguments"
 ---
 
-# Organization & Flowing
+# Organization
 
-## Why Organization Matters
+## Why is organization important?
 
-When you watch the best debaters in the world, it is easy to forget how meticulously structured their speeches are. Their delivery flows so seamlessly that the skeleton holding each speech together becomes almost invisible. When you watch less experienced debaters, however, the absence of that skeleton is immediately obvious. Everyone recognizes the uncomfortable experience of listening to a speaker who has no clear plan for their speech.
+The next thing that I want to talk about is organization. Watching the best debaters in the world, it can be easy to forget that their speeches are, in fact, meticulously ordered. Their speeches flow so smoothly that you almost forget that there's a skeleton behind each one holding it sturdy. When you watch less skilled debaters, though, it becomes obvious that these skeletons are something they lack. Everyone knows the feeling of listening to a debater who clearly lacks a plan. It's not a pleasant one.
 
-Debaters organize three things: **flows**, **speeches**, and **preparation**. This chapter covers flow organization and speech organization; preparation and file organization are covered in [Chapter 10 (Research & Evidence Ethics)](/c/10-research.html) and [Chapter 13 (Topic & Round Strategy)](/c/13-strategy.html).
+Debaters organize things through flows, speeches, and preparation. I'll first go over flow organization, then I'll discuss speech organization. Prep organization will be dealt with in [Chapter 10 (Research)](/c/10-research.html).
 
-## Organizing Your Flow
+## How are flows organized?
 
-I will start from the fundamentals here because, for an embarrassingly long stretch as a beginner, I did not truly know how to flow. Nobody explicitly taught me, so I had to figure it out the hard way.
+I will start from the basics here in terms of organization, especially since as a beginner debater (for an embarrassingly long period of time) I didn't truly know how to flow. Nobody taught me how, so it took me a bit to learn how to do it well.
 
-### Core Flowing Rules
+One general rule to flowing is that each new position (advantage/solvency, topicality/theory shell, kritik/critique, disadvantage, counterplan) should get a new piece of paper (either in Excel or on physical paper—my flow template can be found [here](https://www.dropbox.com/s/gvash4fo4ukntjb/flow%20template%20%282%29.xlsm?dl=0)). You should orient your flow vertically and create a column for each speech. Within each speech, flow a summary of each argument tag (the bolded text above the actual card text). If you have time, flow card warrants and/or author qualifications. It's often not possible to do so in high-speed debate rounds. See [this video](https://www.youtube.com/watch?v=RYIkBG1htEc) for a quick primer.
 
-1. **One sheet per position.** Every distinct position—an affirmative advantage/solvency sheet, topicality or theory shell, kritik, disadvantage, or counterplan—gets its own page (either a physical sheet of paper or a separate tab in Excel; you can download [my Excel flow template here](https://www.dropbox.com/s/gvash4fo4ukntjb/flow%20template%20%282%29.xlsm?dl=0)).
-2. **Orient vertically with one column per speech.** Within each speech column, record a concise summary of each argument's tag (the bolded claim above the card text). If time permits, jot down key warrants and author qualifications—though in high-speed rounds, capturing the claim accurately always comes first. See [this video](https://www.youtube.com/watch?v=RYIkBG1htEc) for a quick visual primer.
-3. **Follow the speaker's order.** Always flow arguments in the order they are spoken. Judges get lost when responses appear out of order unless you explicitly signpost the jump. Judges routinely look directly across their flow from the original argument to interpret your response; if they look at the wrong line, they may misunderstand or miss your answer entirely.
-4. **Do not become a slave to the speech document.** Reading along with your opponent's shared document while they speak is useful,[^ch3-1] but you must practice flowing purely by ear as well. Speakers frequently omit analytics (card-less arguments) from their doc, add extemporaneous arguments, or skip cards without announcing it. It is your responsibility to catch what was actually read aloud.[^ch3-2]
+Remember to always flow in the order that arguments are spoken in. Judges get confused when your responses are out of order (unless you specifically point this out), and they often look at the original argument made to interpret your response (which should be to the immediate right of the original argument on everyone's flow). If the judge looks at the wrong argument, they might not understand your answer to it or where it belongs, so it's your job to prevent this. When flowing, it's fine to read your opponent's document as they're verbalizing it,[^ch3-1] but don't be a slave to your computer. You should practice flowing without having a document to reference, as many people may omit analytics from the speech document,[^ch3-2] extemporaneously give arguments that aren't on the document, and/or skip cards without mentioning that they're skipping them. It's on you to know what they skipped and didn't.[^ch3-3] Be sure to follow the audio in real time to catch these shenanigans.
 
-Debaters often ask whether responses must line up row-for-row with the original arguments across columns. I align them when convenient and skip strict alignment when it slows me down, though other debaters swear by exact lineups. What actually matters is that *you* can instantaneously see which response answers which claim.
+One common question that comes up is whether it's important to precisely line up arguments and their responses across columns. I personally do it when it's convenient and don't when it's inconvenient, but some people are firm believers in one or the other. The important thing is to know which arguments responses are aimed at.
 
-### How to Improve Your Flowing
+Ways to improve flow organization:
 
-- **Flow recorded rounds progressively.** Start by watching and flowing high school LD rounds (the Premier Debate, Victory Briefs, and DebateDrills YouTube channels are great starting points), then move up to college policy rounds. If you can flow college policy cleanly, you can flow anything in LD.
-- **Audit your flows.** Review completed flows with a coach or teammate to spot places where you write too many words or underuse abbreviations. Always capture the **claim** first: once you recognize standard arguments, you can often reconstruct a warrant from its claim, whereas flowing a stray warrant without its claim leaves both you and the judge confused about what you are answering.
-- **Practice without the pause button.** YouTube is convenient, but live practice rounds force you to flow under real time pressure without rewinding.
-- **Know when to pause flowing and just read.** When an opponent reads a dense or unfamiliar position, frantically transcribing words you do not understand wastes precious attention. In those moments, it is often smarter to put your pen down, read along carefully to grasp the thesis, and quickly backflow the main arguments afterward.
-- **Study great judges flowing.** Recordings of high-level rounds that show the judge's screen—such as Harvard HS vs. Michigan State MS (2016 NDT Semifinals) or Northwestern MO vs. Harvard HS—demonstrate that there is no single "correct" aesthetic. The only standard is whether your flow sets you up to give a clear, responsive speech.
+- Practice a lot—start by watching and flowing high school LD rounds (the Premier Debate, Victory Briefs, and DebateDrills YouTube channels are all great places to start), then go to college policy. If you can flow college policy, then you're set for anything.
+- Flow analysis—look for places where you're writing too much and/or not using enough abbreviations. You can have a coach/friend give you feedback on your flow. It's also important to make sure that you're writing down claims of arguments first. It's usually easy to get the gist of the warrant from a claim, especially after you've heard it multiple times. However, flowing warrants without keeping track of claims can leave you and your judge confused about what you're responding to.
+- Do real debates—although YouTube is a great resource, it's sometimes good to take away the luxury of the pause button. Practicing flowing under pressure is important to nailing it.
+- Figure out a balance between listening/reading/flowing—sometimes the best way to stay organized is to not flow and just read. In my career, there were many times where I didn't understand my opponent's argument, so rather than waste time trying to summarize something I didn't even grasp, I just sat there, read along, and listened to them. Later, I made a quick backflow of their main arguments and came up with responses.
+- Watch some good flowers—one example I can think of is the recording of Harvard HS vs. Michigan State MS in the 2016 NDT Semifinals. Also, Northwestern MO vs. Harvard HS. The recordings show the judges flowing the debaters, so you can see how different people flow. Again, there isn't one right way to do it. The important thing is just that you're organized and that your flow sets you up to speak well.
 
-## Organizing Your Speeches
+## How are speeches organized?
 
-### Transitions and Signposting
+Another important facet of organization regards speeches.
 
-Transitions signal to the judge that you are finished with one argument or position and moving to the next. Because judges organize their flow horizontally from argument to response, unclear transitions are an unforced error: you are forcing the judge to separate your arguments for you. Making judges do extra work rarely ends well—the scattershot, purely line-by-line 2NR is the classic example.
+First, let's discuss transitions. Transitions signal to the judge to stop flowing one argument/position and move on to the next. Recall my earlier discussion of how judges try to line up arguments and responses on their flow. If a judge can't obviously tell when you're moving on to the next argument, then you're committing an unforced error. You're making the judge separate your arguments rather than doing it yourself. Forcing judges to do work for you often doesn't have the best consequences (the scattershot, purely line-by-line 2NR discussed earlier is a perfect example of this).
 
-Poor transitions also make judges think you **dropped** arguments. Dropped arguments are lifelines for judges in close rounds because they let the judge decide the debate without having to weigh messy clash. Appearing never to drop anything builds credibility, charisma, and the presumption that you are the more competent debater in the room.[^ch3-3]
+Judges may also think that you're dropping arguments if they're unable to line your arguments up with your opponent's. This is a really bad look. Dropped arguments are often what judges cling to like a lifeline in a tough debate—it lets them avoid resolving clash and thus avoid the risk of resolving it wrong. Therefore, to look like you never drop arguments can help you gain charisma and the presumption that you're more competent than your opponent.[^ch3-4]
 
-Two habits make transitions unmistakable:
+Now let's talk about examples of organization that make transitions obvious.
 
-- **Number your arguments.** Numbering clearly separates where one response ends and the next begins, creating a predictable mental map for the judge. Judges cannot read your mind; discrete numbering makes your structure effortless to track.
-- **Pause briefly between sheets.** Whenever you move to a new page, sheet, or off-case position, pause for a beat to give the judge "pen time" (even on laptops, judges need a moment to switch tabs, especially without macro-enabled templates). While the previous section focused on *your* flow, speech organization is about building the best possible flow for the *judge*.
+The clearest one is numbering your arguments. Not only does it help judges distinguish when one argument ends and the next one begins, but it also gives them a mental map of which responses line up with which arguments. In other words, it makes arguments very discrete. Judges don't have a Neuralink into your brain, which means it's important to give them some predictable structure to fit the content of your speech into.
 
-### Organizing Your Opponent's Arguments
+Another great way to transition is to pause for a little bit when switching pages/sheets/positions (all the same thing, by the way). That way you're giving the judge "pen time" (to be clear, most judges flow on computers nowadays, but that doesn't mean they don't need time to click on the next sheet—especially since many judges don't use macro-enabled flow templates like the one I attached above). While the previous section was primarily focused on your flow, this one focuses on the judge's flow. Take it as self-evident that you must help the judge make their flow as good as can be. That also can include organizing your opponent's arguments for them.
 
-Believe it or not, you can also help organize your opponent's messy arguments on the judge's flow. This reflects a broader truth about debate: **you hold more power over the round than you think.**
+### How can you organize your opponent's arguments?
 
-Judges often *want* to do something—such as discounting blippy, under-warranted arguments—but their bias toward non-intervention keeps them from acting unless a debater explicitly gives them permission. If you have ever judged a round, you know the feeling: *Was that argument too blippy? Did I miss a warrant?* Your job is to confirm that intuition cleanly:
+Believe it or not, you can organize your opponent's arguments on your judge's flow. This leads to a valuable aside.
 
-> "Group the next four arguments. Every complete argument needs a claim, a warrant, and an impact—each of these only has one of the three, so strike them from the flow. Evaluating incomplete blips encourages shallow debates that crowd out real clash."
+As a debater, you hold a lot more power than you think you do. Often, judges want permission to do something (e.g. scratching blippy arguments off the flow). However, most won't unless instructed to do so. If you've ever judged a debate, you've felt that pressure—you've probably had questions in your head like: were those arguments a bit too blippy? Did I actually get every argument they made? Did I miss one? And so on. Judges will probably have an intuition that this is bad, but as a non-interventionist observer, they have a bias towards inaction. Your job here is to confirm the judge's intuition, which might sound something like this:
 
-Not every judge will bite on every framing instruction, of course—which is what your judge preference sheet is for.
+> "Group the next four arguments—every argument has to pass the claim, warrant, and impact test—these arguments each only have one of those three, so you should strike them off the flow because they're incomplete—anything else encourages blippy debates that avoid educational clash."
 
-### Macro-Organization and Digestibility
+Obviously some judges wouldn't bite, but you have a pref sheet for a reason.
 
-You can see crisp micro- and macro-transitions in high-level college policy debates, particularly in late rebuttals. [Georgetown KL vs. Harvard MS at the 2017 National Debate Tournament](https://youtu.be/cl4fkdfJ2sI) is a great example of both.
+### Where should high-level transitions occur?
 
-Macro-level organization is especially important whenever you deviate from a straightforward script—for instance, when answering a large dump of case arguments or giving a rebuttal. Think of it as a brief mid-speech check-in that tells the judge *why* you are going somewhere before you start speaking.
+You can see great transitioning in any high-level college policy debate. You'll notice that transitions between individual arguments are very strong (if a bit quick for high school LD). Later rebuttals have more pronounced transitions, so try to emulate those in your rebuttals. [This debate](https://youtu.be/cl4fkdfJ2sI) between Georgetown KL and Harvard MS at the 2017 National Debate Tournament for college policy is a phenomenal example of both.
 
-Suppose you are negative against a non-topical affirmative grounded in structural pessimism (such as Afropessimism), and you read Topicality alongside a Capitalism Kritik in the 1NC. After the 1AR, Topicality is clearly your winning 2NR, yet you still want to spend a brief slice of time mitigating the affirmative's case. A smart move is to extend a Capitalism Kritik link *as a case takeout* rather than as an external kritik impact. If you abruptly jump to the Cap K sheet and start reading link arguments without explanation, the judge will be baffled. If instead you preface it—"I am extending one Cap K link strictly as case defense to take out their framing, and their K answers don't interact with it"—the judge immediately knows where to put the argument and why it matters.
+One last form of speech organization is a macro-level organization that is only needed when you're deviating from a script (e.g. when you read a large dump of case answers, which you need to organize, or whenever you're giving a rebuttal). It's basically like a mid-speech check-in that helps the judge understand what you're doing. For example, in a debate versus a non-topical aff that makes a claim about structural pessimism (e.g. Afropessimism), say you read topicality and the Cap K. Let's say the 1AR makes it so the obvious 2NR is topicality. You should still spend a bit of time to answer the aff in this scenario. One subtle but strategic thing might be to extend a link from the Cap K, not as an external impact, but as a case answer. The judge would probably be confused if you went to the Cap K after T and just started extending a link without any explanation, but if you prefaced it by saying that you were extending a Cap K link as a takeout to case (and explained why whatever answers they made on the K didn't interact with or prove your argument), then the judge would be much more receptive to your link extension.
 
-Think of this like opening a novel. Books often begin with a prologue that establishes mood or background without immediately connecting to the main plot. Until the reader sees how it fits, that information is *indigestible*. Brief foreshadowing works well, but if too much unconnected information piles up without a narrative frame, the reader grows frustrated and tunes out. Debate speeches work the same way: judges are constantly assembling an argumentative narrative and rely on you to deliver digestible, clearly connected pieces.
+To understand why judges need you to process information for them, let's use starting a new book as an example. Often books begin with a prologue which helps develop the context of the story without contributing directly to the main plot line. I'll call this piece of information indigestible—the judge can't process it and fit it into a narrative because they don't know the actual story yet. This prologue approach is often successful in foreshadowing future plot points of the main story line. However, when left undigested for too long, these pieces of information may make the reader frustrated or confused. This is essentially what happens when giving a debate speech. Judges are constantly trying to put together an argumentative narrative and look to you to give them digestible pieces of content. If you give them too many unconnected pieces of information, which are essentially undigestible, they may just give up, give you low speaks, or not give you the benefit of the doubt.
 
-Finally, calibrate your packaging to your judge's domain knowledge. The more familiar your judge is with the literature and conventions of a position, the more concisely you can package it; the less familiar they are, the more explicitly you must connect the dots. Explaining "extinction first" against a small-impact affirmative looks completely different in front of a parent judge than in front of an experienced policy critic.
+Additionally, different judges require different forms of packaging. The more your judge understands the vocabulary and theory of your argument's domain, the more complexly you can package it. Connecting the dots is essential for judges who have less domain knowledge. For example, implicating your "extinction first" arguments when debating a small-impact aff will be different depending on whether your judge is a parent judge or someone with experience in policy.
 
-In short: always clue the judge in on what you are doing. Clean transitions and intentional packaging are the fastest ways to make your speeches effortless to flow and persuasive to vote on.
+To sum up, you should try to clue the judge into whatever you're doing. Transitions are the best single way to help them organize their flows and create mental models of your strategy. It's in your best interest to become exceptional at transitioning very early on because it's important in every debate. Other forms of packaging are also necessary to make your arguments digestible.
 
-[^ch3-1]: Reading along with the speech doc is also the best way to catch **clipping** (marking text as read without actually vocalizing it). Some judges read along to catch clipping, while many do not—especially in rebuttals.
-[^ch3-2]: You can clarify skipped cards during cross-examination or prep time, though asking too many basic clarifying questions when your opponent spoke clearly can make a judge doubt your flowing competence.
-[^ch3-3]: See Scott Phillips's discussion of "EGN" (Everybody Gets Nothing / avoiding dropped arguments) in [Topicality Basics 1](https://hsimpact.wordpress.com/2020/10/21/topicality-basics-1/).
+[^ch3-1]: This is also useful for catching clipping. Some judges will read along, especially to catch clipping, but many judges will not, especially in rebuttal speeches.
+[^ch3-2]: i.e., card-less arguments.
+[^ch3-3]: You can use some CX or prep time on this, but if you ask too many questions (assuming your opponent was clear), your judge might doubt your competence.
+[^ch3-4]: See [https://hsimpact.wordpress.com/2020/10/21/topicality-basics-1/](https://hsimpact.wordpress.com/2020/10/21/topicality-basics-1/) where Scott talks about EGN for an example of this in the context of topicality.

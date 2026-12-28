@@ -1,10 +1,10 @@
 ---
-page-title: "Chapter 10: Research & Evidence Ethics"
+page-title: "Chapter 10: Research"
 part: "Part III: Research & Resolution"
 prev-url: "/c/09-kritik.html"
 prev-chapter: "9. The Kritik"
 next-url: "/c/11-argument-resolution.html"
-next-chapter: "11. Argument Resolution & Clash"
+next-chapter: "11. Argument Resolution"
 ---
 
 ```{=latex}
@@ -13,106 +13,114 @@ next-chapter: "11. Argument Resolution & Clash"
 \addcontentsline{toc}{part}{Part III: Research \& Resolution}
 ```
 
-# Research & Evidence Ethics
+# Research
 
-## Why Research Matters
+## Why research matters
 
-Research is the foundation of competitive debate. It powers constructive speeches and supplies the raw material that rebuttals extend and compare. Good evidence wins and loses rounds.
+Research is fundamental to debate. It's what constitutes nearly all good constructive speeches and is elaborated on by the rebuttals. Good evidence wins and loses debates.
 
-Research also sits at the core of why judges care about debate in the first place. One of the primary aims of the activity is to learn deeply about complex public issues and emerge more knowledgeable. Most judges want to evaluate substantive clash—which requires research—and they enjoy hearing fresh, well-supported takes on familiar topics. That is also why research is one of the strongest anchors for education-based theoretical arguments (covered in [Chapter 8](/c/08-topicality-and-theory.html)).
+There are a few theoretical reasons why research is important.
 
-## Small Schools vs. Big Schools: Leveling the Field
+First, it's one of the primary goals of debate. It gives you an opportunity to learn a lot about a topic and come out of the activity a more knowledgeable person. This reason doesn't help you be more strategic, but it does help ground our understanding of why so many judges care about it so much. Most judges want to see good clash (which requires research). They also want to learn new things and hear fresh takes on familiar topics (which requires research). There's no way around it. This also means research is a powerful in-road to an education-based theoretical argument (covered in [Chapter 8](/c/08-topicality-and-theory.html)).
 
-Inequity in debate is frequently blamed almost entirely on the gap in research capacity between lone wolves or small programs and powerhouse schools like Harvard-Westlake. While resource gaps are real, treating them as insurmountable causes too many talented debaters to give up on doing great research. The gap between big and small schools is far less about raw card volume than most people assume.
+## How does research differ from school to school?
 
-### What Big Schools Actually Have
+I'll talk now a bit about research as it exists in the debate community. It's unfortunate that so many people attribute inequity in debate to disparate research capacities between the lone wolves and, say, the Harvard-Westlakes of the world. Many people are somewhat—but not totally—accurate in this evaluation. However, it's frustrating to think that people will hear these takes and just give up on doing good research. In this section, I'll talk about how to maximize the value of the time you spend researching. I'll also show that the disparity between big and small schools is not about research as much as many think.
 
-Big schools typically benefit from larger, more dedicated coaching staffs—often full-time coaches who can devote substantial time to guiding students, managing topic preparation, and maintaining deep backfiles.
+Let's discuss the benefits that big schools get in terms of research and how to counteract them as a small-school debater.
 
-### How Small-School Debaters Close the Gap
+Big schools often have more coaching resources, both in terms of number and in terms of dedication. Big schools are the only ones who can afford to pay people to coach debate full time, rather than relying primarily on students like most smaller teams do. That means that they can dedicate a lot more time and focus to making sure their students are prepared. Big schools usually have the advantage of having a lot of prep, and a lot of good prep at that, but smaller-school debaters can do some things to try to level the prep field.
 
-The single most effective strategy for a small-school debater is prioritizing **quality and breadth of applicability over sheer quantity**. Do not spend twenty hours cutting an entire custom position designed to beat one or two teams. Instead, build high-grade positions that apply across the entire topic.
+The number one best thing that small-school debaters can do is focus on quality over quantity. Ideally, each position that you research as a small-school debater should be generally applicable. In other words, it's not smart to cut entire positions meant to beat one or two specific teams.
 
-Many small-school debaters gravitate toward the kritik for this reason. Some choose totalizing, topic-independent kritiks (such as structural pessimism), though I generally find those less strategic if you also want to remain versatile with policy arguments—they create tension with policy positions, demand intense specialization, and run into heavily practiced, mature 1AR blocks.
+Many small-school debaters flock to the K for this reason. The whole point of the kritik is that it criticizes the notion that the aff is a unique deviation from the status quo, which in your case should be related to the topic. Some debaters choose to read totalizing critiques that don't have a topic-specific link (i.e. pessimism), but I don't think these are the most strategic to read if you also want to read some policy arguments. Not only do they have tension with most policy positions, but they also require a lot more dedication to get good at. People's pessimism answers by this point are good since teams have been answering it for years, so it's hard to get into that critique in my opinion.
 
-A stronger approach is cutting a **topic-specific kritik** that links to virtually every affirmative on the resolution. For example, across different topics I researched:
+The better thing to do is to read critiques that take issue with all affs on a single topic. For example, I researched (but unfortunately never read due to judging constraints): a Cap K on the SAT topic that took issue with reforming education to resolve economic disparities; a Heidegger K on the fossil fuel emissions topic that took issue with the scientific management of climate science; and a Spanos K on the nuclear weapons topic that took issue with traditional conceptions of international relations. These critiques took issue with literally every single aff, meaning I could read them against any aff and I would have a negative strategy. There are [many](https://hsimpact.wordpress.com/2019/03/18/ks-on-the-arms-sales-topic/) [guides](https://hsimpact.wordpress.com/2018/06/06/topic-k-example-immigration/) [available](https://hsimpact.wordpress.com/2021/05/27/how-to-start-researching-a-water-topic-k/) on the HS Impact blog for finding topic critiques which I'll leave to Scott Phillips to explain.
 
-- A Capitalism Kritik on the SAT topic critiquing standardized education reform as a vehicle for masking economic inequality;
-- A Heidegger Kritik on the fossil-fuel emissions topic critiquing technocratic management of climate science; and
-- A Spanos Kritik on the nuclear weapons topic critiquing traditional international relations frameworks.
+With a K, you can also just moot big schools' advantage by reading arguments that make their prep irrelevant. This is most common with the K, where you can literally explain the 2NR as whatever wasn't answered in their 1AR. (The reason "Not my Baudrillard" got turned into a meme was because it was initially said by a few great K debaters after all.)
 
-Each took issue with practically every affirmative on its topic, giving me a deep, versatile negative strategy in any round. Scott Phillips has several detailed walkthroughs for finding topic kritiks on HS Impact: [Arms Sales](https://hsimpact.wordpress.com/2019/03/18/ks-on-the-arms-sales-topic/), [Immigration](https://hsimpact.wordpress.com/2018/06/06/topic-k-example-immigration/), and [Water](https://hsimpact.wordpress.com/2021/05/27/how-to-start-researching-a-water-topic-k/).
+People often don't know how to explain their 1AR arguments in the context of your 2NR (if they even know how to explain them at all, which is also pretty uncommon), meaning that getting good at the 2NR on a critique is a good strategy. Some people/teams who debated like this include Ronak Ahuja (Chaminade/Futures/Halstrom RA), Kumail Zaidi (Oak Hall KZ), and Michigan KM.
 
-Mastering a specific critical literature base also neutralizes large-school prep advantages in another way: most opponents rarely update their generic K blocks and struggle to contextualize their 1AR cards to a tailored 2NR. When you truly own a literature base and know every standard 1AR answer cold, you can walk into rounds with your 2NR virtually pre-mapped. Competitors such as Ronak Ahuja, Kumail Zaidi, and Michigan KM demonstrated how dominant deep mastery of a core negative literature base can be.
+People also don't usually update their blocks, which means if you get a corner on the literature and know all the 1AR answers people will read, then you're basically set since you can just write out or prep the entirety of your 2NR.
 
-## How to Research a Topic
+## How to actually do research
 
-### Start Broad Before Hunting for Cards
+So I've talked about the strategy of research, which is a bit of a copout I guess, but it's also important to know how you're going to research when you actually start researching. Except research doesn't work that way. At least initially, it doesn't make sense to go into a topic knowing what you're looking for. It's better to be modest and figure out which lemons the topic is giving you rather than trying to materialize some out of thin air. So, let's get into learning how to actually do research.
 
-The biggest research mistake debaters make is entering a new topic already convinced of the exact argument they want to cut, then trying to force cards into existence. Good research starts with humility: read broadly first and see what arguments the literature actually gives you.
+The best way to research initially, no matter what the topic is and no matter how you approach the topic, is to just start reading about it. Scotty gives a brief primer [here](https://hsimpact.wordpress.com/2013/08/15/the-inverted-pyramid-of-research/) on how to get started with a topic. [This article](https://hsimpact.wordpress.com/2013/08/21/underappreciated-research-practices-part-i/), also by Scotty, is a primer containing some additional useful information.
 
-Scott Phillips's [The Inverted Pyramid of Research](https://hsimpact.wordpress.com/2013/08/15/the-inverted-pyramid-of-research/) and [Underappreciated Research Practices (Part I)](https://hsimpact.wordpress.com/2013/08/21/underappreciated-research-practices-part-i/) lay out the core workflow:
+To sum up the previous point, the first and most important thing is a general understanding of your topic. To repeat Scotty, the best places to start are books and primers summarizing the topic. Usually, books have introductory chapters that describe the history of the topic as well as solution chapters that give different takes on the topic. Intro chapters are good for cutting topicality definitions and counterplan competition arguments. They often try to define a topic, discuss what is useful and not useful to talk about, and make claims about the state of research. The later chapters usually also have decent cards. You can usually use these cards for link/uniqueness/solvency evidence. However, you'll have to get your impact evidence elsewhere, since impacts are generic from topic to topic and usually have their own literature bases. You also should try not to get bogged down while reading lots of seemingly useless knowledge that doesn't have much practical application. Research is a process of trial and error, which means it's hard to know what might be useful when first starting out. You should just skim at first and cut cards that might be useful later.
 
-1. **Begin with books and topic primers.** Introductory chapters map the history, definitions, and boundaries of a topic—ideal for topicality definitions and counterplan competition cards. Later chapters usually explore competing policy proposals, yielding strong link, uniqueness, and solvency evidence. (Terminal impact cards generally come from separate, generic impact literature bases.) Skim aggressively at first; research involves trial and error, so do not get bogged down trying to memorize every background detail. Books offering critical perspectives are harder to spot directly via web search but are gold mines for kritik links—use Google Scholar and Google Books to find them.
-2. **Read ten broad, high-quality articles before cutting.** Filter Google Scholar search results down to ten strong overview articles and read them thoroughly. As Scott Phillips recommends:
-   > Read—okay, so now you want to read about 10 articles to start. These articles should be broad, and since you were selective they should all be high quality. Reading them will give you a solid basis for understanding the issue you are researching and will help you get a handle on what kind of arguments you will want to make (your side) and what you will have to answer (the other side).
-3. **Keep a rough "prospects" file as you read.** While you should resist fully highlighting cards on your first pass, you also never want to lose a great passage and hunt for it twice. Drop promising excerpts into a scratch card file with quick one-line tags so you can return and highlight them cleanly when needed.
-4. **Mine citation networks.** Whenever you find a standout article, inspect four related trails: its footnotes, its bibliography, newer articles that *cite* it (via Google Scholar's "Cited by" link), and other publications by the same author.
-5. **Connect internal links to terminal impacts.** Once you have solid topic-specific link and internal-link evidence, trace those mechanisms outward to strong terminal impacts.
-6. **Check past policy topics for inspiration—then recut everything.** Look up similar past high school or college policy resolutions on Tabroom (check top NDT finishers' wiki pages) to uncover angles, authors, or updated articles you may have missed. For example, DebateDrills adapted the demining counterplan from a past college military-presence topic to major success on the LD military aid topic. Always **recut and update** borrowed arguments yourself: judges can immediately tell when a debater is reading stale, stolen cards without understanding them, and recutting forces you to tighten cards to LD length while surfacing newer sources.
+Other books offer critical takes on a topic—these are harder to come by directly but are usually gold mines for critique link evidence. The key websites to use here are Google and Google Scholar. You can sometimes find PDFs of books on Google Books.
 
-## Topicality Research
+The next thing to look for are articles offering different takes on the topic. These articles should be similar to the book chapters that you read earlier, except they're standalone on Google Scholar. After finding a bunch of articles and then putting aside the least relevant/interesting titles, Scotty recommends the following:
 
-Topicality research uses a slightly different toolkit from policy or kritik research. Beyond introductory book chapters, strong topicality cards define key terms in the resolution, outline what the policy literature treats as the core of the topic, provide case-lists, or directly reject competing definitions.
+> 4. Read—ok so now you want to read about 10 articles to start. These articles should be broad, and since you were selective they should all be high quality. Reading them will give you a solid basis for understanding the issue you are researching and will help you get a handle on what kind of arguments you will want to make (your side) and what you will have to answer (the other side).
 
-Use three primary search engines:
+Scotty here is right not to cut cards first. Also, you don't want to have to re-find an article a second time just to find what you could've noted the first time. So on top of what Scotty says here, I recommend making a card file containing interesting or potentially card-worthy passages. I'd use tags to quickly describe these as well. That way if you need that passage, you can go back and highlight it.
 
-- **Google** and **Google Scholar (Articles)** for academic and policy definitions.
-- **Google Scholar (Case Law)** for judicial definitions. Legal rulings rarely define niche technical phrases like *"lethal autonomous weapons,"* but for broad verbs and legal terms (such as *"eliminate"* on the nuclear arsenals topic), case law is extraordinary.
+If you find a good article, you should also investigate some things related to it, namely the footnote references, the works it cites, the articles that cite it, and other articles by the author, which all might have relevant articles that you might not have found otherwise.
 
-Combine standard definitional search strings with Boolean `OR` operators:
+Once you find some link/internal link evidence that you think is useful, you can start investigating to find a terminal impact to your internal links.
 
-- `"the phrase X"` / `"the term X"` / `"the word X"`
-- `"the meaning of X"` / `"the definition of X"`
-- `"X is defined as"` / `"X means"`
-- `"when defining X"` / `"when categorizing X"`
+After doing your initial research, don't be afraid to look for a past high school or college policy topic that is similar to your topic. Even though the research may be out of date, there might be some arguments that you missed in your initial search. You can often find authors who write about the things that you're looking for, as well as updated versions of articles that past teams have cited. Probably the best way to figure out whose wikis to look at is to look at that year's NDT results on Tabroom and look at the most successful debaters' pages. For instance, DebateDrills on the military aid topic took the demining counterplan from the college policy topic on military presence and deployed it to great success in that year's season. As a general rule though, you should strive to recut and update all arguments you don't cut yourself. Judges can usually smell when you've been stealing cards without putting in extra effort. Recutting and re-highlighting will also give you good sources to further research the topic from and will help you make cards short enough for LD.
 
-For example:
+## How is topicality research different than regular policy/K research?
+
+The next type of research I'll talk about is topicality research, which requires additional methods for success. I talked before about how introductory chapters in topic books usually have good cards, but you usually need something more. Good topicality cards are ones that define terms in the resolution, talk about what the topic "is" about or should be about, give case-lists, or attack counterdefinitions/counter-conceptions of the topic. There are three main resources for researching T: Google, Google Scholar Articles, and Google Scholar Case Law. The first two will give you academic articles on the topic, while the Case Law page will give you court decisions. Since case law usually only defines legal topics, if you try to look up something like "lethal autonomous weapons" you might not get any results. But I cut all of our "eliminate" definitions for both NovDec and JanFeb for my senior year off Google Case Law and we did well with them.
+
+There are some topicality search terms that are pretty useful. Scotty lists some [here](https://hsimpact.wordpress.com/2020/03/17/topicality-cjr-1/) (bullets mine):
+
+- The phrase X
+- The term X
+- The meaning of X
+- X is defined as
+- When defining X
+
+I'll add a few more:
+
+- The word X
+- The definition of X
+- When categorizing X
+- X means
+
+You can combine these in some long Google search like:
 
 ```text
 "the term eliminate" OR "the meaning of eliminate" OR "the word eliminate" OR "the definition of eliminate"
 ```
 
-*(Adapted from Scott Phillips's [Topicality CJR 1](https://hsimpact.wordpress.com/2020/03/17/topicality-cjr-1/).)*
+and so on and so forth.
 
-Cut definitions for **every significant word in the resolution** early in the topic. Those cards double as T-Framework offense, counter-definitions defending your affirmative against surprise T shells, and counterplan competition evidence.
+It's important to cut definitions for every single word in the topic. Not only will these definitions be useful for T-Defend the Topic, but they'll also be essential for when teams read weird topicality arguments against you and you need counterdefinitions to defend your aff. These definitions are easily transferrable to counterplan competition as AFF/NEG perm evidence as well.
 
-## Philosophy Research
+So now that I've talked about policy, topicality, and K research, I'll briefly touch on philosophy research. Philosophy research isn't that predictable on most topics—you'll come across it randomly when authors start citing people like Kant, Aristotle, etc. You can brute force the research by doing Google searches for the cards you're looking for, but doing this has low returns. The real difficulty is finding philosophy frameworks that support one side or another on a topic. It usually takes a philosophy major coach who just intuitively can see the topic in relation to different ideologies and can direct you to which ones most strongly affirm or negate.
 
-Philosophy research behaves differently from empirical research. On most topics, relevant philosophical frameworks emerge organically when policy or legal authors reference thinkers like Kant, Rawls, or Aristotle rather than through brute-force keyword searches. Identifying which ethical frameworks genuinely map onto a resolution often benefits from a coach or mentor with formal philosophy training.
+"Good research" in a policy sense doesn't apply as much for philosophy. Strong philosophy contention-level arguments are not based in empirics/reality as it is. They have more to do with validating intentions and ideals. If your argument requires you to have stellar descriptive evidence then you're doing it wrong.
 
-Crucially, "good evidence" in philosophy debate does not look like good policy evidence. Strong philosophical contentions establish normative principles and ethical consistency rather than empirical predictions; if your philosophy framework depends on granular descriptive empirics to function, something in its structure is off.
+## What is evidence ethics?
 
-## Evidence Ethics
+One last thing to note under the research section is evidence ethics.
 
-Evidence ethics is an area where standards should be non-negotiable. Cutting honest, transparent cards is simple once you follow a clear set of rules:
+Evidence ethics is a topic I feel more strongly about than much of the debate community. I'll explain my view here. I'll point out some things that are good and some things that are bad.
 
-**Good practices:**
+Good:
 
-- Start every card at the beginning of a paragraph and end it at the end of a paragraph.
-- Represent author qualifications accurately as they stood **at the time of publication**.
-- Cite exact, accurate publication dates and full source information.
-- Preserve the original passage intact—never silently delete sentences, omit paragraphs, or insert ellipses to alter meaning.
+- Evidence starts with the beginning of a paragraph and ends with the end of a paragraph.
+- Author qualifications are represented accurately and reflect credentials AT TIME OF PUBLICATION.
+- Dates are accurate.
+- The original passage is preserved in its entirety. There are no omitted paragraphs or ellipses.
 
-**Unacceptable practices:**
+Bad:
 
-- Cutting a card from the middle of a paragraph so surrounding caveats disappear.
-- Reading a **strawman** excerpt without flagging it (quoting a passage where an author summarizes a viewpoint they go on to refute in the very next paragraph).
-- Inflating or misrepresenting author credentials (see Scott Phillips's famous [PSA on the Hunkovic Taiwan impact](https://hsimpact.wordpress.com/2013/09/20/psa-hunkovic-taiwan-impact/)).
-- **Distortive highlighting**—making a card assert a stronger claim than the author wrote, or shrinking qualifying words (*"could," "may," "might"*) down to microscopic font sizes so opponents cannot read them. Choosing not to read a qualifier aloud is fine, provided the unhighlighted text remains clearly legible in normal font size.
+- Evidence is cut from the middle of a paragraph.
+- A strawman piece of evidence is read without indication that it's a strawman (this means reading a piece of evidence that argues a position then ultimately disagrees with it. People almost always leave off the part where the author disagrees with the initial premise).
+- Author qualifications are misrepresented ([e.g. here](https://hsimpact.wordpress.com/2013/09/20/psa-hunkovic-taiwan-impact/)).
+- Selective highlighting—making the card say something that it doesn't actually say.
+- Minimizing important words like "could, may, might." It's fine to not read these, but make sure they're bolded, underlined, or at least a normal font size (not font size 1) so people can point this out.
 
-For detailed citation formatting and live card-cutting walkthroughs, read Scott Phillips's [New Year's Debate Resolutions 1: Evidence Quality](https://hsimpact.wordpress.com/2019/01/14/new-years-debate-resolutions-1-evidence-quality/), study top college wiki citation formats, or listen to [HS Impact Podcast 128](https://hsimpact.wordpress.com/2020/10/23/hsi-podcast-128-yes-alternative-plus-bonus/) starting at 1:09:03.
+All of these should be fairly obvious and intuitive. It's not that hard to cut ethical cards, so just follow the rules and you'll be on your way to success.
 
-## Accessing Paywalled Literature
+Scotty wrote [this article](https://hsimpact.wordpress.com/2019/01/14/new-years-debate-resolutions-1-evidence-quality/) for a quick guide on how to cite evidence well. Alternatively, you can look at one of the top college teams' wikis and copy how they do their cites. Alternatively, you can listen to [this podcast](https://hsimpact.wordpress.com/2020/10/23/hsi-podcast-128-yes-alternative-plus-bonus/) starting at 1:09:03, in which Scotty walks through some examples of cutting evidence.
 
-When researching behind academic paywalls, check legitimate access channels first: your school or local public library's database subscriptions (JSTOR, ProQuest, EBSCO, LexisNexis), Google Scholar's *"All versions"* links (which frequently surface free working papers, university repositories, or SSRN/arXiv preprints), and interlibrary loan requests. Many researchers are also surprisingly willing to email a PDF of their paper to a high school student who sends a polite, concise note asking to read their work.
+Lastly, a lot of people wonder about how to get access to articles and books behind paywalls. Start with your school or local public library's databases (JSTOR, ProQuest, EBSCO), check Google Scholar's "All versions" links for free preprints or university repositories, or email authors directly—many academics are happy to send a PDF to a student who asks politely.

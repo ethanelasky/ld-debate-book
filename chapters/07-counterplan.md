@@ -2,110 +2,120 @@
 page-title: "Chapter 7: The Counterplan"
 part: "Part II: Argumentation"
 prev-url: "/c/06-affirmative.html"
-prev-chapter: "6. The Affirmative"
+prev-chapter: "6. Affirming"
 next-url: "/c/08-topicality-and-theory.html"
 next-chapter: "8. Topicality & Theory"
 ---
 
 # The Counterplan
 
-## How Counterplans Win
+## How do counterplans win?
 
-The foundational principle of a counterplan (CP) is **opportunity cost**: a counterplan must prove that a world excluding part or all of the affirmative is net more desirable than passing the affirmative.
+I'll start with the fundamentals with this one. The most fundamental tenet underpinning a counterplan is that it has to pose an "opportunity cost" to the affirmative. A counterplan must prove a world that excludes part or all of the aff is net desirable. For instance, let's say an aff plan is:
 
-Suppose an affirmative defends:
+- *Plan: we should go to McDonald's for dinner and get burgers* with the advantage of *McDonald's burgers taste good*
 
-> - *Plan:* We should go to McDonald's for dinner and get burgers.
-> - *Advantage:* McDonald's burgers taste good.
+A counterplan might say something like "Counterplan: we should go to In-N-Out and get burgers." Say you argue that the counterplan solves the taste advantage, because In-N-Out is just as tasty as McDonald's. Say you also read a disadvantage that says *McDonald's is very unhealthy compared to In-N-Out*. This debate seems pretty easy to resolve, right? The counterplan solves the aff advantage while avoiding the disadvantage of unhealthiness. Easy neg ballot. This counterplan is called an advantage counterplan because it solves an aff advantage. Simple enough.
 
-The negative responds with:
+A counterplan is composed of three parts: text, solvency, and competition.
 
-> - *Counterplan:* We should go to In-N-Out and get burgers.
-> - *Solvency:* In-N-Out burgers taste just as good as McDonald's.
-> - *Disadvantage (Net Benefit):* McDonald's is much unhealthier than In-N-Out.
+The above counterplan's text is *Counterplan: we should go to In-N-Out and get burgers*.
 
-This round is easy to resolve: the counterplan solves the affirmative's taste advantage while avoiding the disadvantage of unhealthiness. Easy negative ballot. Because this counterplan targets an affirmative advantage, it is called an **advantage counterplan**.
+The solvency is the argument you made about how the counterplan solves the taste advantage. You need qualified evidence to make solvency arguments; in this case, since it's a matter of personal preference, you're qualified. But on most topics, debaters aren't qualified to make arguments in place of carded evidence. It's not your burden as the affirmative to prove that the counterplan doesn't solve—it's the negative's burden to prove that it DOES.
 
-Every complete counterplan has three components:
+In this case, competition is established by the disadvantage. It doesn't make sense to eat McDonald's when In-N-Out is just as tasty and is healthier. This is what we call "competition by net benefits."
 
-1. **Text:** The exact advocacy proposed by the negative (*"Counterplan: we should go to In-N-Out and get burgers"*).
-2. **Solvency:** Evidence proving the counterplan actually resolves the affirmative's advantages. On dinner preference, you are personally qualified; on real debate topics, debaters are not qualified experts and must read carded solvency evidence. It is not the affirmative's burden to prove the counterplan *fails*—it is the negative's burden to prove that it *works*.
-3. **Competition:** A reason why we should adopt the counterplan *instead of* the affirmative (or instead of both together). In the example above, the unhealthiness disadvantage establishes **competition by net benefits**.
+Based on these three points, it's now possible to tell when counterplans are incomplete.
 
-## Spotting Incomplete Counterplans and Making Permutations
+If a counterplan is missing a text then it should be thrown out.
 
-Knowing those three components makes incomplete counterplans easy to spot and dismantle:
+If a counterplan is missing a solvency argument, you should point out that it's unlikely to solve because no qualified expert says it will. (Note: if you're affirmative, read your own advantage or solvency evidence. Your evidence might advocate for an advantage counterplan plank!)
 
-- **Missing text:** Instruct the judge to throw the counterplan out immediately.
-- **Missing solvency:** Point out that no qualified expert claims the counterplan solves. *(Pro tip for affirmatives: read your own 1AC advantage and solvency cards closely—sometimes your own evidence accidentally advocates an advantage counterplan plank!)*
-- **Missing competition:** Read a **permutation** (perm). A legitimate permutation includes **all of the affirmative** plus **some or all of the counterplan**.
+If it's clear the counterplan doesn't compete, the affirmative should make a permutation. Legitimate permutations include all of the affirmative and some/all of the counterplan. For example, imagine this debate:
 
-### Example 1: Non-Competitive Counterplan ("Perm Do Both")
+- 1AC
+  - Plan: the United States should implement a carbon tax.
+  - Advantage: solves global warming
+- 1NC
+  - Counterplan: the United States should create a universal basic income.
+  - Solves poverty
 
-> - **1AC:** Plan: the United States should implement a carbon tax. Advantage: solves global warming.
-> - **1NC:** Counterplan: the United States should create a universal basic income. Solves poverty.
-> - **1AR:** *Perm do both.* The counterplan does not compete—there is no opportunity cost or net benefit to excluding the carbon tax.
+This counterplan clearly doesn't compete—there's no cost that the counterplan poses to doing the affirmative.
 
-### Example 2: The Counterplan Links to the Disadvantage
+So the 1AR should say:
 
-> - **1AC:** Plan: the United States should implement a carbon tax. Advantage: solves global warming.
-> - **1NC:** Counterplan: eliminate gas-powered cars, build carbon capture systems, and ration electricity (solves more global warming). DA: the plan causes a recession → nuclear war.
-> - **1AR:** *The counterplan links to the disadvantage.* Radical climate mandates disrupt the economy just as much as—or more than—the plan, so the DA is not a net benefit to the counterplan.
+- 1AR
+  - Perm do both—they don't compete—there's no net benefit to the counterplan
 
-### Example 3: The Permutation Shields the Link
+The counterplan can also "link to the disadvantage":
 
-> - **1AC:** Plan: the United States should implement a carbon tax. Advantage: solves global warming.
-> - **1NC:** Counterplan: the United States should pay citizens to fight global warming (solves warming and boosts the economy). DA: the plan causes a recession → nuclear war.
-> - **1AR:** *Perm do both—the perm shields the link.* Combining the carbon tax with direct payments accelerates decarbonization while keeping consumer spending high, preventing any recession.
+- 1AC
+  - Plan: the United States should implement a carbon tax.
+  - Advantage: solves global warming
+- 1NC
+  - Counterplan: the United States should get rid of gas-powered cars, create carbon capture systems, and ration electricity.
+  - Solves more global warming
+  - DA: The plan causes a recession → recession causes nuclear war
+- 1AR
+  - The counterplan links to the disad—it destroys the economy through radical actions to fight climate change which means it's not a net benefit to the counterplan
 
-### Perm Do the Counterplan and Presumption
+And perm do both can also "shield the link":
 
-**Perm do the counterplan** argues that the counterplan is either identical to the plan or *plan-plus* (the plan is a subset of the counterplan)—for instance, if both the plan and counterplan simply advocate *"the United States should implement a carbon tax."*
+- 1AC
+  - Plan: the United States should implement a carbon tax.
+  - Advantage: solves global warming
+- 1NC
+  - Counterplan: the United States should pay citizens to fight global warming.
+  - Solves global warming and the economy
+  - DA: The plan causes a recession → recession causes nuclear war
+- 1AR
+  - Perm do both—the perm shields the link—the combination spurs a transition away from fossil fuels while paying people which ensures that spending doesn't decrease and avoids a recession
 
-Because the negative bears the burden of proving an opportunity cost to the affirmative, **presumption flows affirmative** against a counterplan when neither side generates unique offense. By contrast, **presumption flows negative** when the negative defends the status quo, because the affirmative's baseline burden is to prove that departing from the status quo is net desirable.
+One last thing to discuss on the topic of counterplan permutations is *perm do the counterplan*. This argues that the counterplan is either the plan or is plan-plus (for the more mathy among us, the plan is a subset of the counterplan). Imagine the following scenario:
 
-Against bare-bones "text-only" counterplans in the 1NC, always hit three fast beats in the 1AR:
+- Plan: the United States should implement a carbon tax.
+- Counterplan: the United States should implement a carbon tax.
 
-- *Perm do both.*
-- *Zero credit for solvency without qualified solvency evidence.*
-- *Relevant theory arguments (such as conditionality bad).*
+The judge does not have any way to resolve this debate besides believing that the negative has the burden of proving an opportunity cost to doing the affirmative. This is the reason for why the aff gets "presumption" against counterplans (in contrast, the negative gets presumption if they defend the status quo. Presumption answers the question of who the judge should vote for, absent unique offense on either side. The reason why presumption "flows neg" is because the aff's job is to prove the plan would positively impact the status quo. The neg wins if the aff wouldn't improve anything because change is scary).
 
-## Conditionality and Judge Kick
+So we've spent a bunch of time discussing what a counterplan is and brainstorming permutations against different counterplans. The last thing I'll talk about is dealing with crummy counterplans, e.g. ones that are just a text with nothing else.
 
-Most circuit judges allow the negative to introduce multiple advocacies in the 1NC and later choose to stop defending any of them—a practice called **kicking** an advocacy. This is **conditionality**. Common justifications for conditionality include testing the affirmative from multiple real-world angles, preserving negative flexibility against an infinite affirmative prep advantage, and reflecting how real policy debates weigh competing proposals before settling on one.
+Echoing above, there are always a few arguments that are key to make:
 
-One major implication of conditionality is **judge kick**: even if the negative goes for a counterplan in the 2NR and loses it, the judge may still "kick" the counterplan and evaluate the round against the status quo if doing so gives the negative a better route to the ballot. The rationale is that the affirmative must prove its plan beats the *status quo*, not merely that it beats a bad counterplan.
+- Perm do both
+- No credit for solvency when no solvency evidence is presented
+- Relevant theory arguments like conditionality bad
 
-Affirmatives can contest conditionality and judge kick through theory arguments (covered in [Chapter 8](/c/08-topicality-and-theory.html)), proposing two common counter-models:
+## What is conditionality?
 
-- **Unconditionality:** The negative cannot kick its counterplan and must defend it through the end of the round.
-- **Dispositionality:** The negative may kick the counterplan only under specified conditions—most commonly if the affirmative reads a permutation or a theory argument against it. Affirmatives argue dispositionality strikes a fair middle ground that preserves affirmative strategic choice.
+Most judges believe that negs can read multiple advocacies in a single 1NC and can spontaneously choose to stop defending any of them at any time (a.k.a. **kicking** an advocacy). This is called conditionality.
 
-As a rule of thumb, most circuit judges tolerate up to **two conditional advocacies** in a 1NC; beyond that, affirmative "conditionality bad" theory shells become much easier to win. For deeper discussion, read Scott Phillips's [Some Notes on Conditionality Bad](https://hsimpact.wordpress.com/2018/10/30/some-notes-on-conditionality-bad/) and listen to [HS Impact Podcast 121](https://hsimpact.wordpress.com/2020/05/14/hsi-podcast-121-process-cps/) starting around 57:45.
+I'm going to quickly run through some implications and alternatives to conditionality.
 
-## Types of Counterplans
+One implication of conditionality is called judge kick. This means that the judge can also "kick" neg advocacies if it would be beneficial to them. The most basic justification for this is that the aff should not win if they are just better than the counterplan; they should also have to beat the status quo. After all, the aff's burden is to prove that their advocacy is a good idea, not merely that the counterplan is bad.
 
-### Advantage Counterplans
+Affirmatives can read theory arguments about how conditionality and/or judge kick are unfair/uneducational. I'll get into these in [Chapter 8](/c/08-topicality-and-theory.html). They'll often also propose alternatives, namely unconditionality and dispositionality.
 
-An **advantage counterplan** directly targets and solves one or more affirmative advantages and is paired with a disadvantage to establish a net benefit. For a classic example, see the sixth off-case position in Harvard MS's 1NC on the 2016–17 college climate topic ([2016–17 NDT/CEDA OpenCaselist](https://opencaselist.com/ndtceda16)), which solves climate change while avoiding their fourth off-case disadvantage.
+Unconditional counterplans are unkickable. Dispositional counterplans are kickable under certain conditions, which some judges think the negative is free to define. The most common version is that the neg can kick the counterplan if the aff makes a perm or a theory argument. Affs say dispositionality is a happy medium that allows for aff choice rather than neg choice.
 
-### Plan-Inclusive Counterplans (PICs)
+Judges are usually OK with up to 2 conditional advocacies. After that, it becomes much easier for affs to win conditionality bad theory debates.
 
-A **plan-inclusive counterplan (PIC)** adopts the entire affirmative plan *except* for one specific component. For example, against an affirmative that eliminates all fossil fuel subsidies, a negative might propose eliminating all fossil fuel subsidies *except* the Black Lung Disability Trust Fund. The negative absorbs nearly all of the affirmative's offense and wins by subtracting a single harmful piece. ("PIC" is often used as a verb: *the counterplan PICs out of the Black Lung Trust Fund.*) PICs are versatile against both policy and critical affirmatives.
+If you want to read more on conditionality, see [this](https://hsimpact.wordpress.com/2018/10/30/some-notes-on-conditionality-bad/) post by Scotty, and [this](https://hsimpact.wordpress.com/2020/05/14/hsi-podcast-121-process-cps/) HS Impact podcast starting around 57:45.
 
-### Process Counterplans
+## Counterplan types
 
-A **process counterplan** performs the same substantive action as the affirmative while PICing out of its mechanism or decision-making process—for instance, routing a bill through negotiated rulemaking before Congressional passage rather than passing it directly. Because process counterplans closely mirror the affirmative, finding strong net benefits is difficult and the resulting net benefits can feel contrived. A strong example is the second off-case position in UC Berkeley GW's 2017 NDT Semifinals 1NC ([2016–17 NDT/CEDA OpenCaselist](https://opencaselist.com/ndtceda16)).
+There are a bunch of different types of counterplans which I'll go over here.
 
-### Agent Counterplans
+The first and most obvious type of counterplan is the advantage counterplan. Advantage counterplans target aff advantages (hence the name). They are always run in conjunction with a disad to prove the AFF/the perm is bad. For an example, see the 6th OFF in Harvard MS's 1NC from the 2016–17 college policy topic on climate ([2016–17 NDT/CEDA OpenCaselist](https://opencaselist.com/ndtceda16)). The counterplan solves climate change, which is the AFF's advantage, while avoiding the disadvantage (the 4th OFF).
 
-Often grouped alongside process counterplans, an **agent counterplan** executes the plan through a different actor—such as the Supreme Court, executive agencies, or the 50 U.S. states rather than Congress. Different resolutions naturally favor different agents: education topics invite the 50 States counterplan, while immigration topics invite executive-branch counterplans.
+One important counterplan concept is the plan-inclusive counterplan (PIC). This type of counterplan advocates the plan except for some component of it. For example, say the aff says eliminate subsidies for fossil fuels. The neg in this instance says eliminate subsidies for fossil fuels except for the Black Lung Disability Trust Fund. The NEG coopts the aff's offense and becomes preferable by subtracting a bit from the plan. PIC is often used as a verb in debate. The counterplan I just introduced PICs out of the Black Lung Disability Trust Fund. PICs are strategic against both policy and critical strategies which I'll explain more in [Chapter 13](/c/13-strategy.html).
 
-### Internal Net Benefits
+Another type of counterplan is the process counterplan. These counterplans do the same action as the aff but PIC out of the aff's mechanism/process/method. For instance, rather than passing a bill straightforwardly through Congress, the NEG might suggest that a bill first go through a process of negotiated rulemaking that then passes through Congress. You'd still need an answer to the perm. The general rule is that the closer the counterplan is to the aff, the harder it is to find a substantial net benefit. This means that net benefits for process counterplans, which are definitionally very similar to the aff, are often obscure and contrived. One very good process counterplan is the 2nd OFF in Berkeley GW's Semifinals 1NC at the 2017 National Debate Tournament ([2016–17 NDT/CEDA OpenCaselist](https://opencaselist.com/ndtceda16)).
 
-An **internal net benefit** is an answer to the permutation that cannot prove the affirmative bad independently of the counterplan. Compare two scenarios against a Congress affirmative:
+There are several other types of counterplans that get lumped in with the process counterplan.
 
-- **External net benefit:** The negative reads an Executive Counterplan plus a Politics DA. If the affirmative reads a devastating disadvantage to executive action, the negative can simply kick the counterplan and go for the Politics DA alone in the 2NR.
-- **Internal net benefit:** Consider the fourth off-case position in UC Berkeley GW's 2017 NDT Semifinals 1NC ([2016–17 NDT/CEDA OpenCaselist](https://opencaselist.com/ndtceda16))—an International Court of Justice (ICJ) counterplan arguing that ICJ rulings produce independent benefits, and that passing the affirmative plan moots the ICJ case. There is no standalone disadvantage to the affirmative; there is only a reason the counterplan produces an extra benefit that the permutation sacrifices.
+One is the agent counterplan. This suggests the aff be done through a different agent (i.e. the Supreme Court rather than Congress). Different topics lend themselves to different agent counterplans. On a topic about public schooling, a smart counterplan might be the 50 States counterplan, which advocates for state rather than federal action. Other topics (e.g. immigration) lend themselves to executive branch/agency action.
 
-Because PICs and process counterplans (especially generic ones with internal net benefits) require relatively little affirmative-specific research while coopting most of the affirmative's case, they are frequently challenged on theory. Well-constructed affirmatives include built-in solvency preempts (*"ONLY our process/agent solves"*), which we will revisit alongside counterplan strategy in [Chapter 13](/c/13-strategy.html).
+We should also discuss internal net benefits. Internal net benefits are answers to the permutation that can't prove the aff bad independently of the counterplan. This might be a bit confusing, so I'll parse it out a bit more. Let's say the neg reads an executive counterplan and a politics DA versus a Congress aff. If the aff reads a compelling DA to executive action, the neg would be smart to kick the counterplan and just go for the DA in the 2NR. In this case, the neg can kick the counterplan and go for the disad as a reason the aff is bad. Now let's say the neg reads Berkeley GW's ICJ counterplan (the 4th OFF in that same 2017 NDT Semis 1NC on the [2016–17 NDT/CEDA OpenCaselist](https://opencaselist.com/ndtceda16)). This counterplan says that ICJ action is good for reasons beyond the aff's action is good. Its answer to the perm is that the aff's passage would moot an ICJ case, precluding the ruling's positive benefits. This is a classic example of a counterplan with an internal net benefit. There's no disad to the aff, only a reason why the counterplan would be even better.
+
+Plan-inclusive counterplans and process counterplans (especially those with internal net benefits) are often theoretically suspect. They usually involve less preparation, especially if they are generic (meaning they apply to several/all AFFs), and they steal much of the aff's offense. Good affs are written to have answers to all process counterplans (i.e. "ONLY the aff's process solves the impacts we've isolated").

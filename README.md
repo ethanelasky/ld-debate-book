@@ -7,11 +7,11 @@ An open-access textbook covering the fundamentals and strategy of national-circu
 
 ## Table of Contents
 
-- **Foundations:** Preface & Introduction · 1. The Ground Rules of Lincoln-Douglas
-- **Part I — Form & Delivery:** 2. Charisma & Vocal Delivery · 3. Organization & Flowing
-- **Part II — Argumentation:** 4. Micro-Arguments · 5. The Disadvantage · 6. The Affirmative · 7. The Counterplan · 8. Topicality & Theory · 9. The Kritik
-- **Part III — Research & Resolution:** 10. Research & Evidence Ethics · 11. Argument Resolution & Clash
-- **Part IV — Strategy & Mastery:** 12. The Three Games of Debate · 13. Topic & Round Strategy · 14. Mastery: Goals, Intuition & Practice
+- **Foundations:** Preface & Introduction · 1. The Ground Rules
+- **Part I — Form:** 2. Charisma & Sound · 3. Organization
+- **Part II — Argumentation:** 4. Arguments · 5. The Disadvantage · 6. Affirming · 7. The Counterplan · 8. Topicality & Theory · 9. The Kritik
+- **Part III — Research & Resolution:** 10. Research · 11. Argument Resolution
+- **Part IV — Strategy & Mastery:** 12. The Three Games of Debate · 13. Strategy · 14. Conclusion, Goals & Intuition
 - **Reference:** Glossary
 
 ## Building Locally

@@ -1,94 +1,80 @@
 ---
-page-title: "Chapter 11: Argument Resolution & Clash"
+page-title: "Chapter 11: Argument Resolution"
 part: "Part III: Research & Resolution"
 prev-url: "/c/10-research.html"
-prev-chapter: "10. Research & Evidence Ethics"
+prev-chapter: "10. Research"
 next-url: "/c/12-games-of-debate.html"
 next-chapter: "12. The Three Games of Debate"
 ---
 
-# Argument Resolution & Clash
+# Argument Resolution
 
-## The Golden Rule of Argument Resolution
+## The golden rule of argument resolution
 
-Argument resolution flows directly from research, and it is what ultimately decides close rounds: making the judge prefer *your* side of an issue over your opponent's.
+The next thing to talk about is argument resolution, which flows naturally from good research. Argument resolution is what wins debates. It's what makes judges prefer your side of an issue over your opponent's.
 
-The golden rule of argument resolution is simple: **your comparisons can only be as good as your evidence.** You cannot persuasively argue that your card is more recent, better warranted, more specific to the topic, or written by a more qualified author if it simply isn't. Strong research creates the ceiling; strong argument resolution lets you reach it.
+The golden rule of argument resolution is that **your comparisons can only be as good as your evidence**. It's hard to make a compelling case for why your evidence is better / more recent / more specific / written by someone more qualified if it just isn't.
 
-## How to Extend an Argument Clearly
+## Extending arguments clearly
 
-If you fail to give the judge a clear picture of your arguments in rebuttals, it is unlikely they will vote for you—no matter how good your constructive cards were. Every strong rebuttal extension has **three parts**: a top-level explanation, framing and judge instruction, and line-by-line refutation.[^ch11-1]
+It's important to know how to extend arguments correctly. If you fail to give a clear understanding of your arguments to the judge, it's unlikely they'll vote for you.[^ch11-1]
 
-### 1. Top-Level Explanation (Thesis or Impact)
+The first thing that you should do is explain the thesis or impact of your argument. In my opinion, if you're extending an individual argument (i.e. a single card), you should always just explain the thesis of it. If you're extending a position, the choice to explain your overarching thesis or terminal impact should depend on the off/on-case argument you're going for.
 
-Start every extension by crystallizing what the argument *is* in one or two crisp sentences. If you are extending a single card, explain its core thesis. If you are extending an entire position, match your top-level overview to the position type:
+I'll list what I think the best top-level overview explanation is for each:
 
-- **Disadvantage:** State the terminal impact and begin impact comparison immediately.
-- **Counterplan:** Give a crystal-clear summary of what each plank does.
-- **Kritik:** State the core theory of power or impact thesis (depending on the K).
-- **Topicality shell:** Articulate the overarching model of debate (*"Our interpretation is that the aff must defend..."*), then move directly into standards and impact comparison.
-- **Offensive case turn:** Treat it like a disadvantage if it carries an external impact, or state the thesis of the straight turn if it flips an affirmative internal link.
-- **Defensive case turn:** State the core thesis concisely.
+- Critique: theory of power or impact description (dependent on critique).
+- Counterplan: clear explanation of what each plank does.
+- Disadvantage: terminal impact description and comparison.
+- Topicality shell: overarching view of the model that the aff should defend. Something similar to "Our interpretation is that the aff should defend ____." Then, get into impact comparison.
+- Offensive case turn: if it has an external impact, treat it as a disadvantage. If it only straight turns one of the aff's internal links, explain the thesis of the straight turn.
+- Defensive case turn: thesis.
 
-For example, a sharp 25-word disadvantage overview on the 2020 Base DA might sound like:
+This list won't work perfectly for all positions, but it can serve as a guiding tool for when you're unsure.
 
-> "Trump lash-out goes nuclear—strikes on the Chinese mainland spark catastrophic escalation because the CCP escalates to de-escalate, believing it will force the U.S. to back down."
+A sample disadvantage extension for the 2020 Base DA could sound something like "Trump lash-out goes nuclear—strikes on Chinese mainland spark catastrophic escalation because the CCP will escalate to de-escalate, thinking that they'll scare Trump into giving up." This is a good length for any speech starter; it makes a coherent argument in ~25 words, and it clearly paints a picture for the judge of what your argument is.
 
-In two seconds, the judge knows the exact story they are evaluating.
+The second thing to do is frame your argument/position. When I say framing, I mean explaining to the judge why your position should be preferred over your opponent's. If you're extending a full position, this can include weighing (think magnitude, timeframe, probability), turns case, or important issues to deal with in the overview. If you're extending a single piece of evidence, you still need reasons to prefer your cards to your opponent's—examples include depth/breadth/type/specificity of warrants, author/publication qualifications, or recency. And it's also important to create clear judge instruction that describes why your comparisons should matter more than the other side's (i.e. Bostrom, etc.).
 
-### 2. Framing and Judge Instruction
+There is a third type of argument resolution that I call judge instruction. It's important to resolve issues in the judge's mind and instruct them on how to evaluate the round because if you don't, you may not be happy with the judge's defaults. I can think of a few instances that illustrate the importance of this. First, in a debate where the 2NR is a process counterplan that solves the aff with a very questionable net benefit, how should the judge evaluate the net benefit? Is it best for the judge to vote on "any risk" of the disadvantage, or should they hold the negative to the bar of presenting a "complete" argument in the fullest sense of the word? Second, in a policy aff vs. K debate, how should the judge evaluate the perm? Is the perm an advocacy or a test of competition? In what cases does the aff get the perm? To answer the last question, it might be best for the negative to say that the aff only gets the permutation if they prove "no link," but the aff might be better off if the judge thought that the permutation can "shield" some of the link to the aff. It is these framing questions that are mostly unanswered in debates at the 3–3 level and lead to many split decisions in elimination rounds.
 
-Once the judge understands *what* your argument is, explain **why it should be preferred** over your opponent's.
+This isn't to say every argument ever needs multiple framing issues; you have to collapse more so you have time to resolve the most important parts of the debate in your favor.
 
-- **Position-level framing** includes impact weighing (magnitude, timeframe, probability, reversibility), *turns-case* analysis, and overview-level interactions.
-- **Evidence-level comparison** gives concrete reasons to prefer your card over theirs: warrant depth, empirical rigor, methodological specificity, author qualifications, or recency—paired with clear instruction on *why* your comparison metric outweighs theirs.
-- **Judge instruction** explicitly resolves the evaluative defaults inside the judge's head so you are not left at the mercy of their unspoken assumptions. Consider two common examples:
-  1. In a 2NR going for a process counterplan with a thin net benefit, should the judge vote on *"any risk"* of the disadvantage, or require the negative to meet the threshold of a complete, high-probability argument?
-  2. In a policy affirmative vs. kritik debate, is the permutation a standalone advocacy or a test of competition? Does the affirmative need to win *"no link"* to access the perm, or can the perm *"shield"* part of the link?
+The last part of any argument extension is the line-by-line. This is the simplest part of extending an argument; you just need to answer the other side's arguments. You should extend important parts of your argument that you didn't explain above, if any. I've seen many high-level critique debaters extend their link(s) on the permutation, and most for whom politics is the disadvantage du jour always extend uniqueness on the first non-unique argument made by the 2AC/1AR.
 
-Leaving those evaluative questions unaddressed is the #1 reason 3–3 debaters lose close rounds and why elimination-round panels split. You do not need five framing issues on every sheet—collapse strategically so you have time to resolve the issues that actually control the ballot.
+To summarize, there are three parts to extending any argument: first, a top-level explanation that contextualizes your argument for the judge; second, framing issue(s) that show the judge how to evaluate the debate in your favor; third, a line-by-line refutation that proves to the judge that your argument doesn't have glaring holes in it.
 
-### 3. Line-by-Line Refutation
+## Embedded clash {#embedded-clash}
 
-The final step is answering your opponent's specific responses on the flow. Extend any critical parts of your position not yet covered in the overview right where they clash with the other side's answers—just as top kritik debaters extend their strongest links directly onto the permutation, and politics debaters extend uniqueness directly onto the first 1AR non-unique argument.
+Embedded clash is a specific method of shortening transitions on the line-by-line.[^ch11-2] Say you have a sample 1NC case page with the following carded arguments (tags only):
 
-## Embedded Clash {#embedded-clash}
+- No China war
+- Circumvention—the executive hates the plan and won't comply
+- Turn—terrorists steal nuclear weapons in the process of elimination and detonate them
 
-When working through the line-by-line—especially in time-crunched 1ARs and 2NRs—**embedded clash** dramatically improves both speed and persuasive force by cutting filler words out of your transitions.[^ch11-2]
+For many debaters, answering this case hit sounds like:
 
-Suppose the 1NC reads three case answers (tags only):
+- "They say no China war, but they're wrong—China war is real because..."
+- "They say there is circumvention, but..."
+- "They say terrorists steal nukes, but..."
 
-> 1. No China war
-> 2. Circumvention—the executive won't comply with the plan
-> 3. Turn—terrorists steal nuclear weapons during dismantlement
+While this phrasing can be useful in some situations, it's preferable in most cases to use embedded clash instead:
 
-Many debaters answer this flow with sluggish, wordy signposts:
+- "Yes China war—..."
+- "No circumvention—..."
+- "Terrorists don't steal nukes—..."
 
-- *"They say no China war, but they're wrong—China war is real because..."*
-- *"They say there is circumvention, but..."*
-- *"They say terrorists steal nukes, but..."*
+It looks like a small change, but I can't overstate its importance. Not only does it save time on a technical level, it also makes you sound far more argumentatively formidable. It applies to any line-by-line analysis: topicality, the critique, disadvantages, counterplans, or case dumps.
 
-With embedded clash, you answer the opponent's tag directly inside your claim:
+The main exceptions where the longer phrasing is still better: first, when a judge looks confused or is visibly having trouble flowing you; second, against an opponent who doesn't signpost well or jumps around a lot; third, when you have to jump around a lot or are making more overview-style claims rather than strict line-by-line work.
 
-- *"Yes China war—..."*
-- *"No circumvention—..."*
-- *"Terrorists don't steal nukes—..."*
+## Why novices should learn to clash
 
-It looks like a minor phrasing tweak, yet across a four-minute 1AR or six-minute 2NR it saves dozens of seconds while making you sound sharper and more authoritative. Embedded clash works on every sheet: case dumps, topicality, kritiks, disadvantages, and counterplans.
+One thing I'd like to emphasize is the value of learning how to clash as a novice. There are certain arguments that you can read as a novice that make the debate a lot easier for you (e.g. a small aff that avoids links to most disadvantages, or a process counterplan strategy that lets you steal most of the aff). Although these arguments are strategic in the immediate sense, they are not a sustainable strategy in the long-term. These arguments have a high floor but a low ceiling; in other words, you'll sweep your inexperienced opponents, and your more experienced opponents will sweep you (with arguments like topicality or perms/theory, respectively).
 
-Know the three exceptions where explicit *"They say X, we say Y"* signposting is still better:
+Rather than reading clash-avoidant strategies when you're starting debate, it's best to read the biggest affs and the most generic negative strategies. Instead of seeking to avoid predictable clash, you should embrace it—and then get good at beating your opponents because you're just better at disagreement than them. That was one thing it took me way too long to learn.
 
-1. When the judge visibly looks confused or is struggling to flow at speed.
-2. Against an opponent who jumped around the flow or signposted poorly.
-3. When you are jumping across sheets or making broader overview-level comparisons rather than sequential line-by-line responses.
+Lastly, learning how to clash is essential for deploying clash-avoiding strategies well at more advanced levels. Skilled debaters will have answers to everything, so when it comes time to break a process counterplan versus a new aff, you'll be prepared to deal with them.
 
-## Why Novices Should Embrace Clash
-
-As a newer debater, it is tempting to rely on **clash-avoidant strategies**—such as a tiny, hyper-specific affirmative designed to dodge every topic disadvantage, or a generic process counterplan that steals the entire affirmative case. These strategies can feel brilliant early on because they win easy rounds against inexperienced opponents.
-
-In reality, clash-avoidant strategies have a **high floor and a low ceiling**. They sweep beginners, yet collapse against experienced debaters who dismantle tiny affs with topicality and crush cheap process counterplans with permutations, solvency deficits, and theory.
-
-When you are building your foundation, do the exact opposite: read **big, mainstream affirmatives** and **core, generic negative strategies**. Force yourself into direct, predictable clash and learn to beat opponents because your evidence comparison, extensions, and argument resolution are genuinely better than theirs. That lesson took me far too long to learn—and ironically, mastering direct clash is also what makes you lethal later on if you *do* decide to break a tricky process counterplan or narrow affirmative in high-level elimination rounds, because top opponents will have answers to everything and force you back into resolving clash anyway.
-
-[^ch11-1]: Adapted from my blog post [*Improving Argument Extensions in Lincoln-Douglas Debate*](https://ethanelasky.github.io/posts/improving-argument-extensions.html).
-[^ch11-2]: Adapted from my blog post [*Embedded Clash: A Primer for Lincoln-Douglas Debate*](https://ethanelasky.github.io/posts/embedded-clash.html).
+[^ch11-1]: Adapted from my post [Improving Argument Extensions in Lincoln-Douglas Debate](https://ethanelasky.github.io/posts/improving-argument-extensions.html).
+[^ch11-2]: Adapted from my post [Embedded Clash](https://ethanelasky.github.io/posts/embedded-clash.html).

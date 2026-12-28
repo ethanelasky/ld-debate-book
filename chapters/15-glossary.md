@@ -2,7 +2,7 @@
 page-title: "Glossary"
 part: "Reference"
 prev-url: "/c/14-mastery.html"
-prev-chapter: "14. Mastery: Goals, Intuition & Practice"
+prev-chapter: "14. Conclusion, Goals & Intuition"
 ---
 
 # Glossary {.unnumbered}

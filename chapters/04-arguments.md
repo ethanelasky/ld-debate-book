@@ -1,8 +1,8 @@
 ---
-page-title: "Chapter 4: Micro-Arguments"
+page-title: "Chapter 4: Arguments"
 part: "Part II: Argumentation"
 prev-url: "/c/03-organization.html"
-prev-chapter: "3. Organization & Flowing"
+prev-chapter: "3. Organization"
 next-url: "/c/05-disadvantage.html"
 next-chapter: "5. The Disadvantage"
 ---
@@ -13,48 +13,38 @@ next-chapter: "5. The Disadvantage"
 \addcontentsline{toc}{part}{Part II: Argumentation}
 ```
 
-# Micro-Arguments
+# Arguments
 
-## Moving From Form to Content
+## From form to content
 
-If this manual had been written during the Enlightenment, it might have opened right here—building purely from rational argument upward. Because human judges are shaped by delivery and framing first, Part I covered those supposedly "irrational" layers of persuasion before turning to argumentative mechanics.
+This is the spot where the how-to manual for absolute beginners might start if the manual was written in the Enlightenment era—from the ground up. However, I figured I should give you some understanding of supposedly "irrational" judgments before we moved to rational argument.
 
-In Part II, we move to the content of a debate round. We start in this chapter with the **micro-argument**—the atomic unit of debate—before scaling up across Chapters 5 through 9 to the major **macro-arguments** (complete positions): disadvantages, affirmatives, counterplans, topicality, theory, and kritiks.
+Here, I'll walk you through the basics of the micro-level of debate. We'll start from the argument, the most fundamental part of debate. Across the next five chapters, we'll cover how macro-arguments, or positions, are structured and go over examples of each type.
 
-## The Anatomy of an Argument
+## What is an argument?
 
-Every complete argument has three components: a **claim**, a **warrant**, and an **implication**.
+What unifies all arguments is that they each have a claim, a warrant, and an implication. A claim is self-descriptive—it's the 3–8-word phrase that summarizes your argument. Some examples are "No China war," "McDonald's is bad," "Climate change causes extinction," etc. They lack explanatory power on their own, which is what warrants are for.
 
-### Claim
+A warrant answers the question inspired by the claim. For example, given the above claims, you might ask yourself: Why does China war not happen? Why is McDonald's bad? Why does climate change cause extinction? In other words, a warrant is a reason why a claim is considered true. Warrants are usually around 10–15 words long. For example, for the claim "No China war," your warrant could be "trade relations guarantee peace because neither side wants to rupture codependent industries" (which is 12 words).
 
-A claim is the concise headline (typically 3–8 words) summarizing what you are asserting: *"No China war,"* *"McDonald's is bad,"* or *"Climate change causes extinction."* On its own, a claim has zero explanatory power—it simply labels a conclusion. That is what warrants are for.
+Warrants should be self-containing. What I mean by this is that your warrants shouldn't also need warrants. Otherwise, you'll end up in a death spiral of over-explanation. This death spiral can look something like "No China war because trade relations constrain leaders on both sides since presidents are beholden to economic interests which are powerful due to lobbying blah blah blah." Everyone has made arguments like these, so it's important to practice making good warrants.
 
-### Warrant
+The last part of an argument is an implication. Sometimes the implication is obvious. For example, "no China war" implies that their impact is not true and thus that the disadvantage has a lower probability (which is essentially the claim). When the implication is obvious, I recommend omitting it in earlier speeches (1AC/1NC/1AR).
 
-A warrant answers the immediate *"why?"* prompted by the claim: *Why won't China war happen? Why is McDonald's bad? Why does climate change cause extinction?* A strong spoken warrant is usually **10–15 words long**. For the claim *"No China war,"* a crisp warrant might be: *"Trade relations guarantee peace because neither side wants to rupture codependent industries"* (12 words).
+Every argument has an implication. You have a reason behind everything you do in debate and the implication is just that. The reason to argue no China war, for example, is to reduce the probability of your opponent's argument so that yours will seem comparatively more appealing. Conversely, if you don't have a reason to make an argument, don't make it. The reason to do this explanation is because the judge should always know what's going on (which is justified in [Chapter 3](/c/03-organization.html)).
 
-Crucially, **warrants should be self-contained**. A good warrant should not immediately require another chain of warrants just to make sense; otherwise you fall into a death spiral of over-explanation: *"No China war because trade relations constrain leaders since presidents are beholden to economic interests which are powerful due to lobbying..."* Every debater has fallen into that trap, which is why practicing tight warranting pays enormous dividends.
+Debaters should pay special attention here. Not having concise warrants and not being able to explain implications are big inhibitors of progress. I personally had to work on them a lot. I naïvely assumed that because I was already winning rounds that I had these two fundamentals down, but it wasn't until I started resolving this issue midway through my junior year that I began to see glimpses of success. This structure is essential, regardless of style.
 
-### Implication
+## Practicing warrants and implications
 
-The implication explains *what the argument does to the round*. Sometimes the implication is self-evident: arguing *"No China war"* plainly lowers the probability of your opponent's impact and reduces the weight of their disadvantage. When an implication is obvious, it is fine to leave it implicit in early speeches (1AC, 1NC, and 1AR) to save time.
+Some ways to work on warranting:
 
-Even when unspoken early on, every argument must *have* a clear implication. If you cannot articulate why making an argument helps you win the ballot, do not waste time making it. And by the final rebuttals, making those implications explicit ensures the judge always knows exactly what each point accomplishes (as emphasized in [Chapter 3](/c/03-organization.html)).
+- Come up with analytic answers to bad disads and give 1ARs on them. You shouldn't use evidence to do this because the whole point of this exercise is to focus on quality and brevity of warrant. I suggest trying to get to 5 arguments in 30–45 seconds. It's fine if these arguments are under-implicated because they're obviously meant to take out the disad, so it's fine to sandbag the actual implication work until the 2AR. Use a new disad every time you do this drill (preferably one you haven't seen before). That way you'll get strong skills in quickly determining flaws in evidence/arguments, which is useful when 1NCs break new positions against you.
 
-## Why Debaters Struggle Here
+Some ways to work on warrants and implications in tandem:
 
-Overlong warrants and missing implications are two of the biggest bottlenecks in a debater's growth. I personally had to work hard to fix both. Because I was already winning rounds early in my career, I naïvely assumed I had these fundamentals mastered—yet it was not until I addressed them deliberately midway through my junior year that my results genuinely took off. The claim–warrant–implication structure is universal across every style of debate.
+- Redo speeches from college policy rounds, focusing on tight warrants and clear implications.
+- Read long K/policy/philosophy articles and annotate them for claims, warrants, and potential implications. Then explain each card-length excerpt simply (3–5 sentences). This will force you to find what's important in each argument so you can set your implications up well. And once you know the implication you're going for, you can find the warrant that fits it. This is a good skill to practice because often long cards from college policy are hard to sum up, and being good at doing that means you can find inspiration from the college wiki's characteristically long cards.
+- Write your papers in the claim-warrant-implication format. This is applicable beyond just debate. One thing I realized in writing English papers was that good warrants and implications are the name of the game. Teachers often welcome creative warrants for themes discussed in class. They also appreciate side implications that support the main points of your paper.
 
-## Drills for Warrants and Implications
-
-### Practicing Concise Warrants
-
-- **Unprepped analytic 1ARs against weak disads.** Pull a disadvantage you have never seen before and give a 30–45 second analytic 1AR aiming for **five distinct answers** without reading cards. Focusing purely on analytics forces warrant quality and brevity. It is fine to leave implications implicit here (just as you might in a real 1AR before spelling them out in the 2AR). Using unfamiliar disadvantages builds the instinct to spot logical flaws on the fly when opponents break new 1NC positions.
-
-### Practicing Warrants and Implications Together
-
-- **Speech redos from college policy rounds.** Watch a high-level college policy round, flow one speech closely, and give your own redo of the rebuttal focusing on crisp warrants and clear implications.
-- **Annotate long academic articles.** Read dense policy, kritik, or philosophy articles and mark each passage's claims, warrants, and potential round implications. Then summarize each card-length excerpt orally in 3–5 plain sentences. Being able to distill long evidence cleanly lets you draw much more effectively from college wikis, where cards are routinely longer and denser than in high school LD.
-- **Apply the structure outside debate.** Use claim–warrant–implication when writing school essays. Strong analytical papers are built on the exact same foundation: original warrants for central claims paired with clear implications tying each paragraph back to the thesis.
-
-With the building blocks of individual arguments in place, we can now examine how they assemble into complete macro-arguments—starting with the disadvantage.
+The next thing I should talk about is different macro-arguments, or positions. These are made up of many individual arguments and follow the same format.

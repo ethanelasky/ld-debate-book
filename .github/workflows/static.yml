@@ -40,13 +40,6 @@ jobs:
           echo "/Library/TeX/texbin" >> $GITHUB_PATH
           echo "PATH=$PATH:/Library/TeX/texbin" >> $GITHUB_ENV
 
-
-
-      # - name: Setup Pandoc
-      #   uses: pandoc/actions/setup@main
-        # with:
-        #   version: 2.19  # Uncomment and modify if you need a specific version
-
       - name: Clean build directory
         run: |
           rm -rf build
@@ -57,13 +50,10 @@ jobs:
           make
           make files
 
-      # Need this if main domain is www.lddebatebook.com
-      # For now, it is lddebatebook.com, and seems to be working.
       - name: Create CNAME file
         run: |
-          echo "www.lddebatebook.com" > build/html/CNAME
+          echo "lddebatebook.com" > build/html/CNAME
 
-      # pages deploy steps
       - name: Setup Pages
         uses: actions/configure-pages@v5
 

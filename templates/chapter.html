@@ -4,19 +4,19 @@
   <meta charset="utf-8" />
   <meta name="generator" content="pandoc" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
-  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
 
-  <!-- Add Open Graph meta tags for share image -->
-  <meta property="og:image" content="https://raw.githubusercontent.com/ethanelasky/ld-debate-book/master/images/ld-book-share-link.png" />
-  <meta property="og:image:width" content="1920" />
-  <meta property="og:image:height" content="1080" />
-  
-  <!-- <meta property="og:title" content="$if(title-prefix)$$title-prefix$ – $endif$$pagetitle$" /> -->
-  <meta property="og:title" content="$if(page-title)$$page-title$$else$$title$$endif$ | LD Debate Book by Ethan Elasky" />
-  <meta property="og:description" content="The Lincoln-Douglas Debate from First Principles Book" />
-  <meta property="og:url" content="https://lddebatebook.com" />
+  <title>$if(page-title)$$page-title$ | $endif$$title$</title>
+  <meta name="description" content="$if(page-title)$$page-title$ — $endif$Lincoln-Douglas Debate from First Principles by Ethan Nathaniel Elasky." />
 
-  $for(author-meta)$
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="$if(page-title)$$page-title$ | $endif$$title$" />
+  <meta property="og:description" content="Lincoln-Douglas Debate from First Principles by Ethan Nathaniel Elasky." />
+  <meta property="og:image" content="https://lddebatebook.com/images/cover.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="1536" />
+
+$for(author-meta)$
   <meta name="author" content="$author-meta$" />
 $endfor$
 $if(date-meta)$
@@ -25,18 +25,12 @@ $endif$
 $if(keywords)$
   <meta name="keywords" content="$for(keywords)$$keywords$$sep$, $endfor$" />
 $endif$
-  <!-- <title>RLHF Book</title> -->
-   <!-- SEO and Open Graph titles -->
-   <title>
-    $if(page-title)$
-      $page-title$ | LD Debate Book by Ethan Elasky
-    $else$
-      $title$ | LD Debate Book by Ethan Elasky
-    $endif$
-  </title>
-  
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+
   <style>
-    $styles.html()$
     $style.css()$
   </style>
 $for(css)$
@@ -45,7 +39,6 @@ $endfor$
 $if(math)$
   $math$
   <style>
-    /* Target all possible MathJax display containers */
     .MathJax_Display, .MJXc-display, .math.display, mjx-container[jax="CHTML"][display="true"], mjx-container[jax="SVG"][display="true"] {
       overflow-x: auto;
       max-width: 100%;
@@ -53,84 +46,90 @@ $if(math)$
     }
   </style>
 $endif$
-  <!--[if lt IE 9]>
-    <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
-  <![endif]-->
 $for(header-includes)$
   $header-includes$
 $endfor$
 
-<!-- custom js nav -->
-<script src="nav.js" defer></script>
-<script src="header-anchors.js" defer></script>
-
+  <script src="/nav.js" defer></script>
+  <script src="/header-anchors.js" defer></script>
 </head>
 <body>
-$for(include-before)$
-$include-before$
-$endfor$
-$if(title)$
-<header id="title-block-header">
-<h1 class="title"><a href="https://lddebatebook.com/" style="color: inherit; text-decoration: none;">$title$</a></h1>
-$if(subtitle)$
-<p class="subtitle">$subtitle$</p>
-$endif$
-$for(author)$
-<p class="author">$author$</p>
-$endfor$
-<navigation-dropdown expanded="false"></navigation-dropdown>
+  <header class="site-topbar">
+    <div class="site-topbar-inner">
+      <a class="site-brand" href="/">Lincoln-Douglas Debate from First Principles</a>
+      <div class="topbar-links">
+        <a href="/">Home</a>
+        <a href="/book.pdf">PDF</a>
+        <a href="/book.epub">EPUB</a>
+        <a href="https://github.com/ethanelasky/ld-debate-book" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </header>
 
-</header>
+  <main class="page-container">
+    <navigation-dropdown expanded="false"></navigation-dropdown>
+
+    <header class="chapter-header">
+$if(part)$
+      <p class="chapter-part-label">$part$</p>
 $endif$
-<div> <h3> Chapter Contents </h3> </div>
+      <h1 class="chapter-title">$if(page-title)$$page-title$$else$$title$$endif$</h1>
+    </header>
+
 $if(toc)$
-<nav id="$idprefix$TOC" role="doc-toc">
-$if(toc-title)$
-<h2 id="$idprefix$toc-title">$toc-title$</h2>
+$if(table-of-contents)$
+    <aside class="chapter-toc" aria-label="Chapter contents">
+      <p class="chapter-toc-title">In This Chapter</p>
+      <nav id="$idprefix$TOC" role="doc-toc">
+        $table-of-contents$
+      </nav>
+    </aside>
 $endif$
-$table-of-contents$
-</nav>
 $endif$
-<div id="content">
-  $body$
-</div>
 
-<div id="chapter-navigation" style="display: flex; justify-content: space-between; padding: 2em 0;">
-  $if(prev-url)$
-  <a href="$prev-url$" class="prev-chapter">
-    ← Previous: $prev-chapter$
-  </a>
-  $else$
-  <div></div>
-  $endif$
-  
-  $if(next-url)$
-  <a href="$next-url$" class="next-chapter">
-    Next: $next-chapter$ →
-  </a>
-  $endif$
-</div>
-$for(include-after)$
-$include-after$
-$endfor$
-<footer style="padding: 20px; text-align: center;">
-  <hr>
-  Citation <br>
-  <div style="text-align: left; font-size: small; color: #888;">
-    @book{lddebate2024,<br>
-    &nbsp;&nbsp;author = {Ethan Elasky},<br>
-    &nbsp;&nbsp;title = {Lincoln-Douglas Debate from First Principles},<br>
-    &nbsp;&nbsp;year = {2025},<br>
-    &nbsp;&nbsp;publisher = {Online},<br>
-    &nbsp;&nbsp;url = {https://lddebatebook.com}<br>      }
-  </div>
-  <div>
-    <a href="https://github.com/natolambert/rlhf-book" target="_blank">
-      <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" style="width: 40px; height: 40px;">
-    </a>
-    <!-- Add more social links here -->
-  </div>
-  <p>&copy; 2024 Ethan Elasky</p>
-</footer>
+    <article id="content">
+      $body$
+    </article>
+
+    <nav class="chapter-pager" aria-label="Chapter navigation">
+$if(prev-url)$
+      <a href="$prev-url$" class="pager-link pager-link--prev">
+        <span class="pager-label">← Previous</span>
+        <span class="pager-title">$prev-chapter$</span>
+      </a>
+$else$
+      <div></div>
+$endif$
+
+$if(next-url)$
+      <a href="$next-url$" class="pager-link pager-link--next">
+        <span class="pager-label">Next →</span>
+        <span class="pager-title">$next-chapter$</span>
+      </a>
+$else$
+      <div></div>
+$endif$
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="citation-block">
+      <div class="citation-header">
+        <span>BibTeX Citation</span>
+        <button class="copy-cite-btn" type="button">Copy</button>
+      </div>
+      <pre><code id="bibtex-citation">@book{elasky2025lddebate,
+  author    = {Ethan Nathaniel Elasky},
+  title     = {Lincoln-Douglas Debate from First Principles},
+  year      = {2025},
+  publisher = {Online},
+  url       = {https://lddebatebook.com}
+}</code></pre>
+    </div>
+    <div class="footer-meta">
+      <span>&copy; 2025–2026 Ethan Nathaniel Elasky &middot; <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a></span>
+      <span><a href="https://github.com/ethanelasky/ld-debate-book" target="_blank" rel="noopener">Edit on GitHub</a></span>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,123 +1,147 @@
 class NavigationDropdown extends HTMLElement {
-    constructor() {
-      super();
-      
-      // Get the initial expanded state from the attribute, default to false
-      const initialExpanded = this.getAttribute('expanded') === 'true';
-      
-      this.innerHTML = `
-        <div>
-          <button class="dropdown-button" aria-expanded="${initialExpanded}">
-            <span><strong>Navigation</strong></span>
-            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-          
-          <div class="dropdown-content${initialExpanded ? ' open' : ''}">
-    <nav class="chapter-nav">
-      <div class="section">
-        <h3>Introductions</h3>
-        <ol start="1">
-          <li><a href="c/01-introduction.html">Introduction</a></li>
-        </ol>
-      </div>
+  constructor() {
+    super();
 
-      <div class="section">
-        <h3>Form</h3>
-        <ol start="2">
-          <li><a href="c/03-00-form-intro.html">Form Intro</a></li>
-          <li><a href="c/03-01-charisma.html">Charisma</a></li>
-          <li><a href="c/03-02-sound.html">Sound</a></li>
-          <li><a href="c/03-03-organization.html">Organization</a></li>
-        </ol>
-      </div>
+    const initialExpanded = this.getAttribute('expanded') === 'true';
+    const currentPath = window.location.pathname;
 
-      <div class="section">
-        <h3>Arguments</h3>
-        <ol start="6">
-          <li><a href="c/04-00-arguments-intro.html">Arguments Intro</a></li>
-          <li><a href="c/04-01-arguments.html">Arguments</a></li>
-        </ol>
-      </div>
+    const sections = [
+      {
+        title: 'Foundations',
+        items: [
+          { href: '/c/00-preface.html', label: 'Preface & Introduction' },
+          { href: '/c/01-ground-rules.html', label: '1. The Ground Rules' }
+        ]
+      },
+      {
+        title: 'Part I: Form & Delivery',
+        items: [
+          { href: '/c/02-delivery.html', label: '2. Charisma & Vocal Delivery' },
+          { href: '/c/03-organization.html', label: '3. Organization & Flowing' }
+        ]
+      },
+      {
+        title: 'Part II: Argumentation',
+        items: [
+          { href: '/c/04-arguments.html', label: '4. Micro-Arguments' },
+          { href: '/c/05-disadvantage.html', label: '5. The Disadvantage' },
+          { href: '/c/06-affirmative.html', label: '6. The Affirmative' },
+          { href: '/c/07-counterplan.html', label: '7. The Counterplan' },
+          { href: '/c/08-topicality-and-theory.html', label: '8. Topicality & Theory' },
+          { href: '/c/09-kritik.html', label: '9. The Kritik' }
+        ]
+      },
+      {
+        title: 'Part III: Research & Resolution',
+        items: [
+          { href: '/c/10-research.html', label: '10. Research & Evidence Ethics' },
+          { href: '/c/11-argument-resolution.html', label: '11. Argument Resolution & Clash' }
+        ]
+      },
+      {
+        title: 'Part IV: Strategy & Mastery',
+        items: [
+          { href: '/c/12-games-of-debate.html', label: '12. The Three Games of Debate' },
+          { href: '/c/13-strategy.html', label: '13. Topic & Round Strategy' },
+          { href: '/c/14-mastery.html', label: '14. Mastery: Goals & Intuition' }
+        ]
+      },
+      {
+        title: 'Reference',
+        items: [
+          { href: '/c/15-glossary.html', label: 'Glossary' }
+        ]
+      }
+    ];
 
-      <div class="section">
-        <h3>Macro-arguments</h3>
-        <ol start="8">
-          <li><a href="c/05-00-macroarguments-intro.html">Macro-arguments Intro</a></li>
-          <li><a href="c/05-01-disadvantage.html">Disadvantage</a></li>
-          <li><a href="c/05-02-affirmative.html">Affirmative</a></li>
-          <li><a href="c/05-03-counterplan.html">Counterplan</a></li>
-          <li><a href="c/05-04-topicality.html">Topicality</a></li>
-          <li><a href="c/05-05-theory.html">Theory</a></li>
-          <li><a href="c/05-06-kritik.html">Kritik</a></li>
-        </ol>
-      </div>
+    const sectionsHtml = sections.map(section => {
+      const itemsHtml = section.items.map(item => {
+        const isActive = currentPath === item.href || currentPath.endsWith(item.href);
+        return `<li><a href="${item.href}"${isActive ? ' class="active" aria-current="page"' : ''}>${item.label}</a></li>`;
+      }).join('');
 
-      <div class="section">
-        <h3>Research</h3>
-        <ol start="15">
-          <li><a href="c/06-research.html">Research</a></li>
-        </ol>
-      </div>
-
-      <div class="section">
-        <h3>Strategy</h3>
-        <ol start="16">
-          <li><a href="c/07-strategy.html">Strategy</a></li>
-        </ol>
-      </div>
-
-      <div class="section">
-        <h3>Conclusion</h3>
-        <ol start="17">
-          <li><a href="c/08-conclusion.html">Conclusion</a></li>
-          <li><a href="c/09-goals.html">Goals</a></li>
-        </ol>
-      </div>
-            <div class="section">
-        <h3>Extra</h3>
-        <ol start="19">
-          <li><a href="c/XX-glossary.html">Glossary</a></li>
-          <li><a href="c/ZZ-appendices.html">Appendices</a></li>
-        </ol>
-      </div>
-    </nav>
-  </div>
-</div>
+      return `
+        <div class="nav-section">
+          <h3>${section.title}</h3>
+          <ul>${itemsHtml}</ul>
+        </div>
       `;
-  
-      // Set up click handler
+    }).join('');
+
+    this.innerHTML = `
+      <div class="nav-dropdown-wrap">
+        <button class="dropdown-button" type="button" aria-expanded="${initialExpanded}">
+          <span>Table of Contents</span>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="dropdown-content${initialExpanded ? ' open' : ''}">
+          <nav class="chapter-nav" aria-label="Book chapters">
+            ${sectionsHtml}
+          </nav>
+          <div class="nav-footer-bar">
+            <a href="/">Book Home</a>
+            <a href="/book.pdf">Download PDF</a>
+            <a href="/book.epub">Download EPUB</a>
+            <a href="https://github.com/ethanelasky/ld-debate-book" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+    `;
+
+    const button = this.querySelector('.dropdown-button');
+    const content = this.querySelector('.dropdown-content');
+
+    button.addEventListener('click', () => {
+      const isExpanded = button.getAttribute('aria-expanded') === 'true';
+      button.setAttribute('aria-expanded', String(!isExpanded));
+      content.classList.toggle('open');
+    });
+
+    this.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') {
+        button.setAttribute('aria-expanded', 'false');
+        content.classList.remove('open');
+        button.focus();
+      }
+    });
+  }
+
+  static get observedAttributes() {
+    return ['expanded'];
+  }
+
+  attributeChangedCallback(name, oldValue, newValue) {
+    if (name === 'expanded') {
       const button = this.querySelector('.dropdown-button');
       const content = this.querySelector('.dropdown-content');
-      
-      button.addEventListener('click', () => {
-        const isExpanded = button.getAttribute('aria-expanded') === 'true';
-        button.setAttribute('aria-expanded', !isExpanded);
-        content.classList.toggle('open');
-      });
-    }
-    
-    // Add attribute change observer
-    static get observedAttributes() {
-      return ['expanded'];
-    }
-    
-    attributeChangedCallback(name, oldValue, newValue) {
-      if (name === 'expanded') {
-        const button = this.querySelector('.dropdown-button');
-        const content = this.querySelector('.dropdown-content');
-        const isExpanded = newValue === 'true';
-        
-        if (button && content) {
-          button.setAttribute('aria-expanded', isExpanded);
-          content.classList.toggle('open', isExpanded);
-        }
+      const isExpanded = newValue === 'true';
+
+      if (button && content) {
+        button.setAttribute('aria-expanded', String(isExpanded));
+        content.classList.toggle('open', isExpanded);
       }
     }
+  }
 }
 
-// Only define the component once
 if (!customElements.get('navigation-dropdown')) {
   customElements.define('navigation-dropdown', NavigationDropdown);
 }
+
+document.addEventListener('DOMContentLoaded', () => {
+  const copyBtn = document.querySelector('.copy-cite-btn');
+  const citeCode = document.querySelector('#bibtex-citation');
+  if (copyBtn && citeCode) {
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText(citeCode.textContent.trim()).then(() => {
+        const original = copyBtn.textContent;
+        copyBtn.textContent = 'Copied';
+        setTimeout(() => {
+          copyBtn.textContent = original;
+        }, 1800);
+      }).catch(() => {});
+    });
+  }
+});

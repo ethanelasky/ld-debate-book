@@ -8,29 +8,31 @@ rights: CC-BY-NC-SA-4.0
 lang: en-US
 mainlang: english
 otherlang: english
-tags: [book, debate, manual, guide, speech, competition, ebook]
-date: 10 Sep 2025
+tags: [book, debate, lincoln-douglas, manual, guide, speech, competition, ebook]
+date: 2026
 abstract: |
-  This book will cover every aspect of becoming a great debater. Skills in charisma, sound, organization, micro-argumentation, macro-argumentation, research, argument resolution, and strategy are all necessary. They’re mainly achievable through high-quality and deliberate practice.
-Filter preferences:
-  - pandoc-crossref
+  This book will cover every aspect of becoming a great debater. Skills in charisma, sound, organization, micro-argumentation, macro-argumentation, research, argument resolution, and strategy are all necessary. They're mainly achievable through high-quality and deliberate practice.
 geometry:
-  - margin=1.5in # Sets all margins (top, bottom, left, right) equally
+  - margin=1.25in
+fontsize: 11pt
+linestretch: 1.15
+colorlinks: true
+linkcolor: NavyBlue
+urlcolor: NavyBlue
+citecolor: NavyBlue
+toccolor: Black
 linkReferences: true
 link-citations: true
 numbersections: true
-# for better code processing
+secnumdepth: 2
 listings: true
-# add pages in pdf between chapters
 header-includes:
   - |
     ```{=latex}
-    % Add new page before chapters start
-    \pretocmd{\section}{\newpage}{}{}  
-    % more stable tables in pdf
+    % Start each chapter (# section) on a fresh page
+    \pretocmd{\section}{\clearpage}{}{}
+    % Clean table alignment support
     \usepackage{array}
     \newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1\textwidth}}
     ```
-# Taken from Nathan Lambert's RLHF book metadata https://github.com/natolambert/rlhf-book/blob/main/metadata.yml
 ---
-

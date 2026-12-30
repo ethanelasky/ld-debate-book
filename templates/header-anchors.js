@@ -1,45 +1,34 @@
 /**
- * Adds anchor links to all headings on the page.
- * When clicked, the anchor link copies the URL with fragment to the clipboard.
+ * Adds subtle section anchor links to h2-h4 headings on chapter pages.
  */
-document.addEventListener('DOMContentLoaded', function() {
-  // Find all heading elements
-  const headings = document.querySelectorAll('h1, h2, h3, h4, h5, h6');
-  
-  headings.forEach(function(heading) {
-    // Skip headings without IDs
+document.addEventListener('DOMContentLoaded', function () {
+  const headings = document.querySelectorAll('#content h2, #content h3, #content h4');
+
+  headings.forEach(function (heading) {
     if (!heading.id) return;
-    
-    // Create anchor element
+
     const anchor = document.createElement('a');
     anchor.classList.add('header-anchor');
     anchor.href = '#' + heading.id;
-    anchor.textContent = '🔗';
+    anchor.textContent = '#';
     anchor.title = 'Copy link to this section';
-    
-    // Add click handler to copy the URL
-    anchor.addEventListener('click', function(e) {
+    anchor.setAttribute('aria-label', 'Copy link to section: ' + heading.textContent);
+
+    anchor.addEventListener('click', function (e) {
       e.preventDefault();
-      
-      // Create the full URL with fragment
       const url = window.location.href.split('#')[0] + '#' + heading.id;
-      
-      // Copy to clipboard
-      navigator.clipboard.writeText(url).then(function() {
-        // Visual feedback that link was copied
-        const originalTitle = anchor.title;
-        anchor.title = 'Link copied to clipboard!';
-        
-        // Reset title after a delay
-        setTimeout(function() {
-          anchor.title = originalTitle;
-        }, 2000);
-      }).catch(function(err) {
-        console.error('Could not copy text: ', err);
-      });
+      window.history.replaceState(null, '', '#' + heading.id);
+
+      navigator.clipboard.writeText(url).then(function () {
+        anchor.textContent = 'copied';
+        anchor.classList.add('copied');
+        setTimeout(function () {
+          anchor.textContent = '#';
+          anchor.classList.remove('copied');
+        }, 1600);
+      }).catch(function () {});
     });
-    
-    // Add the anchor to the heading
+
     heading.appendChild(anchor);
   });
 });

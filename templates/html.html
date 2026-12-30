@@ -4,19 +4,18 @@
   <meta charset="utf-8" />
   <meta name="generator" content="pandoc" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
-  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
 
-  <!-- Add Open Graph meta tags for share image -->
-  <meta property="og:image" content="https://raw.githubusercontent.com/ethanelasky/ld-debate-book/master/images/ld-book-share-link.png" />
-  <meta property="og:image:width" content="1920" />
-  <meta property="og:image:height" content="1080" />
+  <title>$title$ — $author$</title>
+  <meta name="description" content="Lincoln-Douglas Debate from First Principles by Ethan Nathaniel Elasky." />
 
-  <!-- <meta property="og:title" content="$if(title-prefix)$$title-prefix$ – $endif$$pagetitle$" /> -->
-  <meta property="og:title" content="LD Debate Book by Ethan Elasky" />
-  <meta property="og:description" content="The Lincoln-Douglas Debate from First Principles Book" />
-  <meta property="og:url" content="https://lddebatebook.com" />
+  <meta property="og:type" content="book" />
+  <meta property="og:title" content="$title$" />
+  <meta property="og:description" content="Lincoln-Douglas Debate from First Principles by Ethan Nathaniel Elasky." />
+  <meta property="og:url" content="https://lddebatebook.com/" />
+  <meta property="og:image" content="https://lddebatebook.com/images/ld-book-share-link.png" />
 
-  $for(author-meta)$
+$for(author-meta)$
   <meta name="author" content="$author-meta$" />
 $endfor$
 $if(date-meta)$
@@ -25,92 +24,124 @@ $endif$
 $if(keywords)$
   <meta name="keywords" content="$for(keywords)$$keywords$$sep$, $endfor$" />
 $endif$
-  <!-- <title>$if(title-prefix)$$title-prefix$ – $endif$$pagetitle$</title> -->
-   <!-- SEO and Open Graph titles -->
-  <title>
-    LD Debate Book by Ethan Elasky
-  </title>
 
   <style>
-    $styles.html()$
     $style.css()$
   </style>
 $for(css)$
   <link rel="stylesheet" href="$css$" />
 $endfor$
-$if(math)$
-  $math$
-  <style>
-    /* Target all possible MathJax display containers */
-    .MathJax_Display, .MJXc-display, .math.display, mjx-container[jax="CHTML"][display="true"], mjx-container[jax="SVG"][display="true"] {
-      overflow-x: auto;
-      max-width: 100%;
-      padding: 0.5em 0;
-    }
-  </style>
-$endif$
-  <!--[if lt IE 9]>
-    <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
-  <![endif]-->
-$for(header-includes)$
-  $header-includes$
-$endfor$
 
-<!-- custom js nav -->
-<script src="nav.js" defer></script>
-
+  <script src="/nav.js" defer></script>
 </head>
 <body>
-$for(include-before)$
-$include-before$
-$endfor$
-$if(title)$
-<header id="title-block-header">
-<h1 class="title">$title$</h1>
+  <header id="title-block-header">
+    <h1 class="title">$title$</h1>
 $if(subtitle)$
-<p class="subtitle">$subtitle$</p>
+    <p class="subtitle">$subtitle$</p>
 $endif$
 $for(author)$
-<p class="author">$author$</p>
+    <p class="author">$author$</p>
 $endfor$
-<navigation-dropdown expanded="true"></navigation-dropdown>
-
+    <p class="book-links">
+      <a href="/c/00-preface.html">Start reading</a> &middot;
+      <a href="/book.pdf">PDF</a> &middot;
+      <a href="/book.epub">EPUB</a> &middot;
+      <a href="https://github.com/ethanelasky/ld-debate-book" target="_blank" rel="noopener">GitHub</a>
+    </p>
 $if(abstract)$
-<div class="abstract">
-  <h2>Abstract</h2>
-  $abstract$
-</div>
-$endif$
-</header>
-$endif$
-  <section id="changelog" style="padding: 20px; text-align: center;">
-    <h2>Changelog</h2>
-    <p><strong>10 September 2025 </strong>: First edition.</p>
-  </section>
-  <section id="acknowledgements" style="padding: 20px; text-align: center;">
-    <h2>Acknowledgements</h2>
-    <p>I would like to thank the people who helped me directly with this project. A major shoutout to Scott Phillips, for answering my detailed questions and for writing the HS Impact blog, which I cite extensively.</p>
-    <p>I would also like to acknowledge those who have significantly influenced my thoughts about debate, whether through lab, coaching sessions or writing. An incomplete list: Whit Jackson, Paras Kumar, Raffi Piliero, David Asafu-Adjaye, Jacob Nails, Danielle and David Dosch.</p>
-    <p>Additionally, thank you to the <a href="https://github.com/ethanelasky/ld-debate-book/graphs/contributors">contributors on GitHub</a> who helped improve this project.</p>
-  </section>
-  <footer style="padding: 20px; text-align: center;">
-    <hr>
-    Citation <br>
-    <div style="text-align: left; font-size: small; color: #888;">
-      @book{lddebate2024,<br>
-      &nbsp;&nbsp;author = {Ethan Elasky},<br>
-      &nbsp;&nbsp;title = {Lincoln-Douglas Debate from First Principles},<br>
-      &nbsp;&nbsp;year = {2025},<br>
-      &nbsp;&nbsp;publisher = {Online},<br>
-      &nbsp;&nbsp;url = {https://lddebatebook.com}<br>      }
+    <div class="abstract">
+      $abstract$
     </div>
-    <div>
-      <a href="https://github.com/ethanelasky/ld-debate-book" target="_blank">
-        <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" style="width: 40px; height: 40px;">
-      </a>
-      <!-- Add more social links here -->
+$endif$
+  </header>
+
+  <main>
+    <section class="home-toc" id="contents">
+      <h2>Contents</h2>
+
+      <div class="toc-part">
+        <h3>Foundations</h3>
+        <ul>
+          <li><a href="/c/00-preface.html">Preface &amp; Introduction</a></li>
+          <li><span class="toc-num">1.</span><a href="/c/01-ground-rules.html">The Ground Rules</a></li>
+        </ul>
+      </div>
+
+      <div class="toc-part">
+        <h3>Part I: Form</h3>
+        <ul>
+          <li><span class="toc-num">2.</span><a href="/c/02-delivery.html">Charisma &amp; Sound</a></li>
+          <li><span class="toc-num">3.</span><a href="/c/03-organization.html">Organization</a></li>
+        </ul>
+      </div>
+
+      <div class="toc-part">
+        <h3>Part II: Argumentation</h3>
+        <ul>
+          <li><span class="toc-num">4.</span><a href="/c/04-arguments.html">Arguments</a></li>
+          <li><span class="toc-num">5.</span><a href="/c/05-disadvantage.html">The Disadvantage</a></li>
+          <li><span class="toc-num">6.</span><a href="/c/06-affirmative.html">Affirming</a></li>
+          <li><span class="toc-num">7.</span><a href="/c/07-counterplan.html">The Counterplan</a></li>
+          <li><span class="toc-num">8.</span><a href="/c/08-topicality-and-theory.html">Topicality &amp; Theory</a></li>
+          <li><span class="toc-num">9.</span><a href="/c/09-kritik.html">The Kritik</a></li>
+        </ul>
+      </div>
+
+      <div class="toc-part">
+        <h3>Part III: Research &amp; Resolution</h3>
+        <ul>
+          <li><span class="toc-num">10.</span><a href="/c/10-research.html">Research</a></li>
+          <li><span class="toc-num">11.</span><a href="/c/11-argument-resolution.html">Argument Resolution</a></li>
+        </ul>
+      </div>
+
+      <div class="toc-part">
+        <h3>Part IV: Strategy &amp; Mastery</h3>
+        <ul>
+          <li><span class="toc-num">12.</span><a href="/c/12-games-of-debate.html">The Three Games of Debate</a></li>
+          <li><span class="toc-num">13.</span><a href="/c/13-strategy.html">Strategy</a></li>
+          <li><span class="toc-num">14.</span><a href="/c/14-mastery.html">Conclusion, Goals &amp; Intuition</a></li>
+        </ul>
+      </div>
+
+      <div class="toc-part">
+        <h3>Reference</h3>
+        <ul>
+          <li><a href="/c/15-glossary.html">Glossary</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="acknowledgements">
+      <h2>Acknowledgements</h2>
+      <p>I would like to thank the people who helped me directly with this project. A major shoutout to Scott Phillips, for answering my detailed questions and for writing the HS Impact blog, which I cite extensively.</p>
+      <p>I would also like to acknowledge those who have significantly influenced my thoughts about debate, whether through lab, coaching sessions, or writing. An incomplete list: Whit Jackson, Paras Kumar, Raffi Piliero, David Asafu-Adjaye, Jacob Nails, and Danielle and David Dosch.</p>
+      <p>Additionally, thank you to the <a href="https://github.com/ethanelasky/ld-debate-book/graphs/contributors">contributors on GitHub</a> who helped improve this project.</p>
+    </section>
+
+    <section id="changelog">
+      <h2>Changelog</h2>
+      <ul>
+        <li><strong>2026:</strong> Reorganized into four balanced parts across 14 chapters plus a completed glossary; expanded Argument Resolution; fixed links and builds.</li>
+        <li><strong>10 September 2025:</strong> First edition.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p class="citation-label">Citation</p>
+    <pre><code>@book{elasky2025lddebate,
+  author    = {Ethan Nathaniel Elasky},
+  title     = {Lincoln-Douglas Debate from First Principles},
+  year      = {2025},
+  publisher = {Online},
+  url       = {https://lddebatebook.com}
+}</code></pre>
+    <div class="footer-bottom">
+      <span>&copy; 2025–2026 Ethan Nathaniel Elasky &middot; <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a></span>
+      <span><a href="https://github.com/ethanelasky/ld-debate-book" target="_blank" rel="noopener">GitHub</a></span>
     </div>
-    <p>&copy; 2024 Ethan Elasky</p>
-  </footer>  
+  </footer>
 </body>
 </html>
